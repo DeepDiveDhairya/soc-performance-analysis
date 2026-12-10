@@ -2,7 +2,7 @@
 
 Data from TechAPI: https://github.com/GetTechAPI/TechAPI
 
-The upstream data is licensed under CC BY-SA 4.0; see [data/README.md](data/README.md) and [upstream data notice](https://github.com/GetTechAPI/TechAPI/blob/develop/data/LICENSE.md).
+Selected portions of upstream data and software are reused; this notice does not attribute the entire project to TechAPI. The upstream data is licensed under CC BY-SA 4.0; see [data/README.md](data/README.md) and [upstream data notice](https://github.com/GetTechAPI/TechAPI/blob/develop/data/LICENSE.md).
 
 The following MIT notice applies to any reused TechAPI software, not automatically to this entire project. The exact extent of reused upstream software has not been independently established. No new project-wide software licence is granted by this notice.
 

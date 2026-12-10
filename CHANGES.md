@@ -8,3 +8,5 @@
 - Original files remain unchanged; local database, empty notebook and original pickle not included. New trained model included in the published repository.
 
 - Clarified self-directed project status and upstream dataset attribution; documented CC BY-SA 4.0 and MIT third-party notices.
+
+- Refined attribution to distinguish selective TechAPI reuse from the broader personal project; retained applicable upstream licence notices.

@@ -1,12 +1,20 @@
 # OnePlus & SoC Performance Analytics
 
-GTU internship capstone | Dhairya Joshi | Rubixe data science internship
+**SoC Intelligence** · Machine learning & hardware analytics portfolio · Dhairya Joshi
+
+Extended from a Rubixe data science internship capstone for GTU, with subsequent AI-assisted code review and reproducibility improvements.
 
 A Python regression and interactive analytics project exploring the relationship between mobile processor specifications and AnTuTu scores. The Streamlit dashboard includes hardware analytics, OnePlus catalogue insights, model evaluation and hypothetical predictions.
 
 ## Quick start
 
-Tested notebook environment: Python 3.13.5, scikit-learn 1.8.0. Python 3.13 is recommended for reproducing the pinned environment. Streamlit runtime has not been tested here.
+```bash
+git clone https://github.com/DeepDiveDhairya/soc-performance-analysis.git
+cd soc-performance-analysis
+```
+
+
+Tested notebook environment: Python 3.13.5, scikit-learn 1.8.0. Python 3.13 is recommended for reproducing the pinned environment. Local Streamlit execution has been confirmed by the author on macOS. No hosted dashboard is provided.
 
 ```bash
 python -m venv .venv
@@ -16,7 +24,32 @@ python -m jupyter nbconvert --to notebook --execute --inplace notebook.ipynb --E
 streamlit run app.py
 ```
 
-Run from the repository root. The notebook regenerates figures, CSV metrics and `model/soc_pipeline.pkl`. Only load pickle/joblib artifacts you trust. The generated model is excluded from Git by default; the app has a training fallback.
+Run from the repository root. The notebook regenerates figures, CSV metrics and `model/soc_pipeline.pkl`. Only load pickle/joblib artifacts you trust. A trained pipeline is included in `model/`; the app also has a training fallback.
+
+## Dashboard features
+
+- Overview: benchmark KPIs and generational trends.
+- Hardware Analytics: manufacturer, process node and release-year filters.
+- OnePlus Insights: phone specifications and chipset comparisons.
+- Model Lab: evaluation metrics, predictions and feature importance.
+- ML Prediction: configurable hardware inputs and what-if analysis.
+- Dataset: inspect and download source tables.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[TechAPI hardware JSON] --> B[build_dataset.py]
+    B --> C[SoC and OnePlus CSVs]
+    C --> D[EDA and labelled SoC selection]
+    D --> E[Train-test split]
+    E --> F[Imputation, scaling and encoding]
+    F --> G[Regression and GridSearchCV]
+    G --> H[Evaluation and charts]
+    G --> I[Saved Random Forest pipeline]
+    C --> J[Streamlit dashboard]
+    I --> J
+```
 
 ## Dataset and methodology
 
@@ -29,11 +62,20 @@ Run from the repository root. The notebook regenerates figures, CSV metrics and 
 
 | Model | Held-out R² | MAE | RMSE |
 |---|---:|---:|---:|
-| Random Forest | 0.8826 | 195487 | 328495 |
-| Random Forest (tuned, exported) | 0.8811 | 193712 | 330600 |
-| Extra Trees | 0.8601 | 201852 | 358559 |
+| Random Forest | 0.8826 | 195,487 | 328,495 |
+| Random Forest (tuned) | 0.8811 | 193,712 | 330,600 |
+| Decision Tree | 0.8685 | 211,527 | 347,659 |
+| XGBoost | 0.8639 | 200,196 | 353,608 |
+| Extra Trees | 0.8601 | 201,852 | 358,559 |
+| Linear Regression | 0.8579 | 245,287 | 361,406 |
+| Gradient Boosting | 0.8574 | 210,674 | 361,982 |
+| Ridge | 0.8541 | 245,400 | 366,117 |
 
 See `results/model_metrics.csv` for all eight models. The tuned RF uses 100 trees, max depth 10 and min samples split 2. Its training CV mean R² is 0.8484; Extra Trees has the highest training CV mean (0.9219) but the project retains its original Random Forest focus.
+
+## Analytical visualisations
+
+![Model comparison](figures/day13_model_comparison.png)
 
 ![Observed feature correlations](figures/day10_heatmap.png)
 ![Held-out predictions](figures/actual_vs_predicted.png)

@@ -1,0 +1,594 @@
+base_model,name,release_date,soc,ram_gb,battery_mah,weight_g,screen_inch,year
+12,OnePlus 12,2024-01-01,snapdragon-8-gen-3,24.0,5400,220.0,,2024
+oneplus-ace-3-pro-5g-top-edition-dual-sim-td-lte-cn-1tb-pjx110-bbk-corvette,OnePlus Ace 3 Pro 5G Top Edition Dual SIM TD-LTE CN 1TB PJX110 (BBK Corvette),2024-07-03,qualcomm-snapdragon-8-gen-3-sm8650-ab,24.0,6100,212.0,6.83,2024
+ace-3-pro,OnePlus Ace 3 Pro,2024-07-03,0,24.0,6100,207.0,,2024
+13,OnePlus 13,2024-10-01,snapdragon-8-elite,24.0,6000,210.0,6.82,2024
+ace-2-pro,OnePlus Ace 2 Pro,2023-08-23,snapdragon-8-gen-2,24.0,5000,210.0,,2023
+oneplus-12-5g-top-edition-dual-sim-td-lte-cn-1tb-pjd110-bbk-waffle,OnePlus 12 5G Top Edition Dual SIM TD-LTE CN 1TB PJD110 (BBK Waffle),2023-12-11,qualcomm-snapdragon-8-gen-3-sm8650-ab,24.0,5400,220.0,6.82,2023
+oneplus-ace-2-pro-5g-top-edition-dual-sim-td-lte-cn-1tb-pja110-bbk-xigua,OnePlus Ace 2 Pro 5G Top Edition Dual SIM TD-LTE CN 1TB PJA110 (BBK Xigua),2023-08-24,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,24.0,5000,210.0,6.74,2023
+oneplus-ace-3-pro-5g-porcelain-collector-edition-dual-sim-td-lte-cn-1tb-pjx110-bbk-corvette,OnePlus Ace 3 Pro 5G Porcelain Collector Edition Dual SIM TD-LTE CN 1TB PJX110 (BBK Corvette),2024-07-03,qualcomm-snapdragon-8-gen-3-sm8650-ab,24.0,6100,225.0,6.83,2024
+11r,OnePlus 11R,2023-02-01,snapdragon-8-plus-gen-1,18.0,5000,204.0,6.74,2023
+oneplus-ace-2-5g-red-edition-dual-sim-td-lte-cn-512gb-phk110-bbk-udon,OnePlus Ace 2 5G Red Edition Dual SIM TD-LTE CN 512GB PHK110 (BBK Udon),2023-03-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,18.0,5000,202.0,6.74,2023
+ace-2-red,Ace 2 5G Red Edition Dual SIM TD-LTE CN 512GB PHK110,2023-03-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,18.0,5000,202.0,6.74,2023
+ace-2,OnePlus Ace 2,2023-02-01,snapdragon-8-plus-gen-1,18.0,5000,204.0,6.74,2023
+,Ace 2,2023-02-12,snapdragon-8-plus-gen-1,18.0,5000,202.0,6.74,2023
+ace-2-5g-red-edition-dual-sim-td-lte-cn-512gb-phk110,Ace 2 5G Red Edition Dual SIM TD-LTE CN 512GB PHK110,2023-03-01,qualcomm-snapdragon,18.0,5000,202.0,6.74,2023
+oneplus-12r-5g-top-edition-global-dual-sim-td-lte-256gb-cph2609-bbk-aston,OnePlus 12R 5G Top Edition Global Dual SIM TD-LTE 256GB CPH2609 (BBK Aston),2024-02-06,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5500,207.0,6.78,2024
+ace-5-pro,OnePlus Ace 5 Pro,2024-12-01,snapdragon-8-elite,16.0,6100,203.0,6.78,2024
+ace-3v,OnePlus Ace 3V,2024-03-25,qualcomm-snapdragon,16.0,5500,200.0,,2024
+12r,OnePlus 12R,2024-01-01,snapdragon-8-gen-2,16.0,5500,207.0,6.78,2024
+open,OnePlus Open,2024-01-01,snapdragon-8-gen-2,16.0,4805,239.0,,2024
+nord-4,OnePlus Nord 4,2024-07-01,snapdragon-7-plus-gen-3,16.0,5500,199.5,6.74,2024
+oneplus-12,OnePlus 12,2024-01-23,snapdragon-8-gen-3,16.0,5400,220.0,6.82,2024
+oneplus-ace-3-5g-genshin-impact-special-edition-dual-sim-td-lte-cn-512gb-pje110-bbk-aston,OnePlus Ace 3 5G Genshin Impact Special Edition Dual SIM TD-LTE CN 512GB PJE110 (BBK Aston),2024-02-01,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5500,207.0,6.78,2024
+ace-5,OnePlus Ace 5,2024-12-01,snapdragon-8-gen-3,16.0,6415,206.0,6.78,2024
+oneplus-ace-3v-5g-premium-edition-dual-sim-td-lte-cn-512gb-pjf110-bbk-audi,OnePlus Ace 3V 5G Premium Edition Dual SIM TD-LTE CN 512GB PJF110 (BBK Audi),2024-03-26,qualcomm-snapdragon-7-gen-3-5g-sm7675,16.0,5500,200.0,6.74,2024
+oneplus-12-5g-premium-edition-global-dual-sim-td-lte-512gb-cph2581-bbk-waffle,OnePlus 12 5G Premium Edition Global Dual SIM TD-LTE 512GB CPH2581 (BBK Waffle),2024-01-29,qualcomm-snapdragon-8-gen-3-sm8650-ab,16.0,5400,220.0,6.82,2024
+13-16gb-ram-512gb,OnePlus 13 (16GB RAM+ 512GB),2025-01-07,snapdragon-8-elite,16.0,6000,210.0,,2025
+13t,OnePlus 13T,2025-04-01,snapdragon-8-elite,16.0,6260,185.0,6.32,2025
+ace-5-racing,Oneplus Ace 5 Racing (16GB+512GB),2025-05-27,0,16.0,7100,200.0,6.77,2025
+15r-16gb-ram-512gb,OnePlus 15R (16GB RAM + 512GB),2025-12-17,qualcomm-snapdragon-8-gen5,16.0,7400,213.0,,2025
+13r,OnePlus 13R,2025-01-07,snapdragon-8-gen-3,16.0,6000,206.0,,2025
+oneplus-10t-5g-top-edition-dual-sim-td-lte-in-256gb-cph2413-bbk-ovaltine,OnePlus 10T 5G Top Edition Dual SIM TD-LTE IN 256GB CPH2413 (BBK Ovaltine),2022-08-06,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,4800,203.5,6.7,2022
+oneplus-ace-pro-5g-yuanshen-limited-edition-dual-sim-td-lte-cn-512gb-pgp110-bbk-ovaltine,OnePlus Ace Pro 5G Yuanshen Limited Edition Dual SIM TD-LTE CN 512GB PGP110 (BBK Ovaltine),2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,4800,203.5,6.7,2022
+13r-16gb-ram-512gb,OnePlus 13R (16GB RAM + 512GB),2025-01-07,qualcomm-snapdragon-8-gen3,16.0,6000,206.0,,2025
+15-5g-16gb-ram-512gb,OnePlus 15 5G (16GB RAM + 512GB),2025-10-27,snapdragon-8-elite-gen-5,16.0,7300,211.0,,2025
+ace-5-ultra,Oneplus Ace 5 Ultra (16GB+512GB),2025-05-27,0,16.0,6700,206.0,6.83,2025
+ace-3,OnePlus Ace 3,2024-01-15,0,16.0,5500,207.0,,2024
+oneplus-ace-3-5g-top-edition-dual-sim-td-lte-cn-1tb-pje110-bbk-aston,OnePlus Ace 3 5G Top Edition Dual SIM TD-LTE CN 1TB PJE110 (BBK Aston),2024-01-01,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5500,207.0,6.78,2024
+oneplus-ace-3-pro-5g-premium-edition-dual-sim-td-lte-cn-256gb-pjx110-bbk-corvette,OnePlus Ace 3 Pro 5G Premium Edition Dual SIM TD-LTE CN 256GB PJX110 (BBK Corvette),2024-07-03,qualcomm-snapdragon-8-gen-3-sm8650-ab,16.0,6100,212.0,6.83,2024
+ace,Ace Pro 5G Top Edition Dual SIM TD-LTE CN 512GB PGP110,2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,4800,203.5,6.7,2022
+ace-yuanshen-limited,Ace Pro 5G Yuanshen Limited Edition Dual SIM TD-LTE CN 512GB PGP110,2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,4800,203.5,6.7,2022
+ace-pro,Oneplus Ace Pro (16GB RAM),2022-08-15,qualcomm,16.0,4800,203.5,6.7,2022
+ace-pro-5g-top-edition-dual-sim-td-lte-cn-512gb-pgp110,Ace Pro 5G Top Edition Dual SIM TD-LTE CN 512GB PGP110,2022-08-01,qualcomm-snapdragon,16.0,4800,203.5,6.7,2022
+13s,Oneplus 13s (16GB+512GB),2025-06-12,0,16.0,5850,185.0,6.32,2025
+10t-5g-top-edition-td-lte-na-256gb-cph2417,10T 5G Top Edition TD-LTE NA 256GB CPH2417,2022-08-01,qualcomm-snapdragon,16.0,4800,203.5,6.7,2022
+oneplus-10t,OnePlus 10T,2022-08-03,snapdragon-8-plus-gen-1,16.0,4800,204.0,6.7,2022
+oneplus-10t-5g-top-edition-td-lte-na-256gb-cph2417-bbk-ovaltine,OnePlus 10T 5G Top Edition TD-LTE NA 256GB CPH2417 (BBK Ovaltine),2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,4800,203.5,6.7,2022
+oneplus-ace-pro-5g-top-edition-dual-sim-td-lte-cn-256gb-pgp110-bbk-ovaltine,OnePlus Ace Pro 5G Top Edition Dual SIM TD-LTE CN 256GB PGP110 (BBK Ovaltine),2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,4800,203.5,6.7,2022
+oneplus-10t-5g-top-edition-global-dual-sim-td-lte-256gb-cph2415-bbk-ovaltine,OnePlus 10T 5G Top Edition Global Dual SIM TD-LTE 256GB CPH2415 (BBK Ovaltine),2022-08-06,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,4800,203.5,6.7,2022
+oneplus-15,OnePlus 15,2025-10-27,snapdragon-8-elite-gen-5,16.0,7300,211.0,6.78,2025
+10t-5g-top-edition-global-dual-sim-td-lte-256gb-cph2415,10T 5G Top Edition Global Dual SIM TD-LTE 256GB CPH2415,2022-08-06,qualcomm-snapdragon,16.0,4800,203.5,6.7,2022
+nord-3,OnePlus Nord 3,2023-07-01,dimensity-9000,16.0,5000,193.5,6.74,2023
+oneplus-ace-2-pro-5g-premium-edition-dual-sim-td-lte-cn-512gb-pja110-bbk-xigua,OnePlus Ace 2 Pro 5G Premium Edition Dual SIM TD-LTE CN 512GB PJA110 (BBK Xigua),2023-08-24,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,210.0,6.74,2023
+oneplus-11-5g-top-edition-dual-sim-td-lte-cn-256gb-phb110-bbk-salami,OnePlus 11 5G Top Edition Dual SIM TD-LTE CN 256GB PHB110 (BBK Salami),2023-01-09,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+oneplus-11-pro,OnePlus 11 Pro,2023-01-01,snapdragon-8-gen-2,16.0,5000,204.0,6.7,2023
+11-5g-top-edition-global-dual-sim-td-lte-256gb-cph2449,11 5G Top Edition Global Dual SIM TD-LTE 256GB CPH2449,2023-02-16,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+oneplus-ace-2-pro-5g-genshin-impact-limited-edition-dual-sim-td-lte-cn-512gb-pja110-bbk-xigua-xiyou,OnePlus Ace 2 Pro 5G Genshin Impact Limited Edition Dual SIM TD-LTE CN 512GB PJA110 (BBK Xigua Xiyou),2023-09-01,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,210.0,6.74,2023
+oneplus-ace-2v-5g-top-edition-dual-sim-td-lte-cn-1tb-php110-bbk-vitamin,OnePlus Ace 2V 5G Top Edition Dual SIM TD-LTE CN 1TB PHP110 (BBK Vitamin),2023-05-31,mediatek-dimensity-9000-mt6983,16.0,5000,191.5,6.74,2023
+ace-2v,OnePlus Ace 2V,2023-03-07,dimensity-9000-plus,16.0,5000,191.5,,2023
+11-jupiter-rock-limited,11 5G Jupiter Rock Limited Edition Dual SIM TD-LTE CN 512GB PHB110,2023-01-09,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,203.0,6.7,2023
+11-5g-jupiter-rock-limited-edition-dual-sim-td-lte-cn-512gb-phb110,11 5G Jupiter Rock Limited Edition Dual SIM TD-LTE CN 512GB PHB110,2023-01-09,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,203.0,6.7,2023
+ace-pro-5g-top-edition-dual-sim-td-lte-cn-256gb-pgp110,Ace Pro 5G Top Edition Dual SIM TD-LTE CN 256GB PGP110,2022-08-01,qualcomm-snapdragon,16.0,4800,203.5,6.7,2022
+oneplus-ace-pro-5g-top-edition-dual-sim-td-lte-cn-512gb-pgp110-bbk-ovaltine,OnePlus Ace Pro 5G Top Edition Dual SIM TD-LTE CN 512GB PGP110 (BBK Ovaltine),2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,4800,203.5,6.7,2022
+ace-pro-5g-yuanshen-limited-edition-dual-sim-td-lte-cn-512gb-pgp110,Ace Pro 5G Yuanshen Limited Edition Dual SIM TD-LTE CN 512GB PGP110,2022-08-01,qualcomm-snapdragon,16.0,4800,203.5,6.7,2022
+11-5g-top-edition-dual-sim-td-lte-cn-512gb-phb110,11 5G Top Edition Dual SIM TD-LTE CN 512GB PHB110,2023-01-09,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+11-pro,OnePlus 11 Pro 256GB,2023-01-01,snapdragon-8-gen-2,16.0,5000,204.0,,2023
+10t-5g,Oneplus 10T 5G,2022-08-06,qualcomm-snapdragon,16.0,4800,203.5,6.7,2022
+11-5g,Oneplus 11 5G,2023-01-09,qualcomm-snapdragon,16.0,5000,205.0,6.7,2023
+10t,10T 5G Top Edition TD-LTE NA 256GB CPH2417,2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,4800,203.5,6.7,2022
+11-5g-top-edition-dual-sim-td-lte-cn-256gb-phb110,11 5G Top Edition Dual SIM TD-LTE CN 256GB PHB110,2023-01-09,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+11-5g-top-edition-dual-sim-td-lte-in-256gb-cph2447,11 5G Top Edition Dual SIM TD-LTE IN 256GB CPH2447,2023-02-14,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+nord-3-5g-16gb-ram-256gb,OnePlus Nord 3 5G (16GB RAM + 256GB),2023-07-05,dimensity-9000-plus,16.0,5000,193.5,,2023
+10t-5g-top-edition-dual-sim-td-lte-in-256gb-cph2413,10T 5G Top Edition Dual SIM TD-LTE IN 256GB CPH2413,2022-08-06,qualcomm-snapdragon,16.0,4800,203.5,6.7,2022
+ace-2-5g-top-edition-dual-sim-td-lte-cn-512gb-phk110,Ace 2 5G Top Edition Dual SIM TD-LTE CN 512GB PHK110,2023-02-12,qualcomm-snapdragon,16.0,5000,204.0,6.74,2023
+oneplus-11-5g-top-edition-dual-sim-td-lte-na-256gb-cph2451-bbk-salami,OnePlus 11 5G Top Edition Dual SIM TD-LTE NA 256GB CPH2451 (BBK Salami),2023-02-16,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+oneplus-nord-3-5g-top-edition-global-dual-sim-td-lte-256gb-cph2493-bbk-vitamin,OnePlus Nord 3 5G Top Edition Global Dual SIM TD-LTE 256GB CPH2493 (BBK Vitamin),2023-07-01,mediatek-dimensity-9000-mt6983,16.0,5000,193.5,6.74,2023
+ace-2-5g-top-edition-dual-sim-td-lte-cn-256gb-phk110,Ace 2 5G Top Edition Dual SIM TD-LTE CN 256GB PHK110,2023-02-12,qualcomm-snapdragon,16.0,5000,204.0,6.74,2023
+11r-5g-top-edition-dual-sim-td-lte-in-256gb-cph2487,11R 5G Top Edition Dual SIM TD-LTE IN 256GB CPH2487,2023-02-01,qualcomm-snapdragon,16.0,5000,204.0,6.74,2023
+11,OnePlus 11,2023-01-09,snapdragon-8-gen-2,16.0,5000,205.0,,2023
+oneplus-11-5g-top-edition-global-dual-sim-td-lte-256gb-cph2449-bbk-salami,OnePlus 11 5G Top Edition Global Dual SIM TD-LTE 256GB CPH2449 (BBK Salami),2023-02-16,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+oneplus-11-5g-top-edition-dual-sim-td-lte-in-256gb-cph2447-bbk-salami,OnePlus 11 5G Top Edition Dual SIM TD-LTE IN 256GB CPH2447 (BBK Salami),2023-02-14,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+11-5g-top-edition-dual-sim-td-lte-na-256gb-cph2451,11 5G Top Edition Dual SIM TD-LTE NA 256GB CPH2451,2023-02-16,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+oneplus-11-5g-jupiter-rock-limited-edition-dual-sim-td-lte-cn-512gb-phb110-bbk-salami,OnePlus 11 5G Jupiter Rock Limited Edition Dual SIM TD-LTE CN 512GB PHB110 (BBK Salami),2023-01-09,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,203.0,6.7,2023
+oneplus-12-5g-premium-edition-dual-sim-td-lte-cn-512gb-pjd110-bbk-waffle,OnePlus 12 5G Premium Edition Dual SIM TD-LTE CN 512GB PJD110 (BBK Waffle),2023-12-11,qualcomm-snapdragon-8-gen-3-sm8650-ab,16.0,5400,220.0,6.82,2023
+oneplus-12-5g-premium-edition-dual-sim-td-lte-cn-1tb-pjd110-bbk-waffle,OnePlus 12 5G Premium Edition Dual SIM TD-LTE CN 1TB PJD110 (BBK Waffle),2023-12-11,qualcomm-snapdragon-8-gen-3-sm8650-ab,16.0,5400,220.0,6.82,2023
+oneplus-11,OnePlus 11,2023-02-07,snapdragon-8-gen-2,16.0,5000,205.0,6.7,2023
+oneplus-ace-2-5g-top-edition-dual-sim-td-lte-cn-256gb-phk110-bbk-udon,OnePlus Ace 2 5G Top Edition Dual SIM TD-LTE CN 256GB PHK110 (BBK Udon),2023-02-12,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,5000,204.0,6.74,2023
+oneplus-ace-2-5g-top-edition-dual-sim-td-lte-cn-512gb-phk110-bbk-udon,OnePlus Ace 2 5G Top Edition Dual SIM TD-LTE CN 512GB PHK110 (BBK Udon),2023-02-12,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,5000,204.0,6.74,2023
+oneplus-11r-5g-top-edition-dual-sim-td-lte-in-256gb-cph2487-bbk-udon,OnePlus 11R 5G Top Edition Dual SIM TD-LTE IN 256GB CPH2487 (BBK Udon),2023-02-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,16.0,5000,204.0,6.74,2023
+oneplus-11r,OnePlus 11R,2023-02-07,snapdragon-8-plus-gen-1,16.0,5000,205.0,6.7,2023
+oneplus-ace-2v-5g-top-edition-dual-sim-td-lte-cn-512gb-php110-bbk-vitamin,OnePlus Ace 2V 5G Top Edition Dual SIM TD-LTE CN 512GB PHP110 (BBK Vitamin),2023-03-01,mediatek-dimensity-9000-mt6983,16.0,5000,191.5,6.74,2023
+oneplus-11-5g-top-edition-dual-sim-td-lte-cn-512gb-phb110-bbk-salami,OnePlus 11 5G Top Edition Dual SIM TD-LTE CN 512GB PHB110 (BBK Salami),2023-01-09,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5000,205.0,6.7,2023
+oneplus-nord-3-5g-top-edition-dual-sim-td-lte-in-256gb-cph2491-bbk-vitamin,OnePlus Nord 3 5G Top Edition Dual SIM TD-LTE IN 256GB CPH2491 (BBK Vitamin),2023-07-01,mediatek-dimensity-9000-mt6983,16.0,5000,193.5,6.74,2023
+oneplus-open-5g-2023-premium-edition-global-td-lte-512gb-cph2551-bbk-hedwig,OnePlus Open 5G 2023 Premium Edition Global TD-LTE 512GB CPH2551 (BBK Hedwig),2023-10-19,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,4805,245.0,6.31,2023
+oneplus-ace-3-5g-top-edition-dual-sim-td-lte-cn-512gb-pje110-bbk-aston,OnePlus Ace 3 5G Top Edition Dual SIM TD-LTE CN 512GB PJE110 (BBK Aston),2024-01-01,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5500,207.0,6.78,2024
+oneplus-ace-2v-5g-top-edition-dual-sim-td-lte-cn-256gb-php110-bbk-vitamin,OnePlus Ace 2V 5G Top Edition Dual SIM TD-LTE CN 256GB PHP110 (BBK Vitamin),2023-03-01,mediatek-dimensity-9000-mt6983,16.0,5000,191.5,6.74,2023
+oneplus-ace-3-pro-5g-premium-edition-dual-sim-td-lte-cn-512gb-pjx110-bbk-corvette,OnePlus Ace 3 Pro 5G Premium Edition Dual SIM TD-LTE CN 512GB PJX110 (BBK Corvette),2024-07-03,qualcomm-snapdragon-8-gen-3-sm8650-ab,16.0,6100,207.0,6.83,2024
+oneplus-12r-5g-top-edition-dual-sim-td-lte-na-256gb-cph2611-bbk-aston,OnePlus 12R 5G Top Edition Dual SIM TD-LTE NA 256GB CPH2611 (BBK Aston),2024-02-13,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5500,207.0,6.78,2024
+oneplus-ace-3-pro-5g-porcelain-collector-edition-dual-sim-td-lte-cn-512gb-pjx110-bbk-corvette,OnePlus Ace 3 Pro 5G Porcelain Collector Edition Dual SIM TD-LTE CN 512GB PJX110 (BBK Corvette),2024-07-03,qualcomm-snapdragon-8-gen-3-sm8650-ab,16.0,6100,225.0,6.83,2024
+oneplus-12r,OnePlus 12R,2024-01-23,snapdragon-8-gen-2,16.0,5500,207.0,6.78,2024
+oneplus-12r-5g-top-edition-dual-sim-td-lte-in-256gb-cph2585-bbk-aston,OnePlus 12R 5G Top Edition Dual SIM TD-LTE IN 256GB CPH2585 (BBK Aston),2024-02-06,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,16.0,5500,207.0,6.78,2024
+oneplus-12-5g-premium-edition-dual-sim-td-lte-in-512g-cph2573-bbk-waffle,OnePlus 12 5G Premium Edition Dual SIM TD-LTE IN 512G CPH2573 (BBK Waffle),2024-01-29,qualcomm-snapdragon-8-gen-3-sm8650-ab,16.0,5400,220.0,6.82,2024
+oneplus-12-5g-premium-edition-dual-sim-td-lte-na-512g-cph2583-bbk-waffle,OnePlus 12 5G Premium Edition Dual SIM TD-LTE NA 512G CPH2583 (BBK Waffle),2024-02-06,qualcomm-snapdragon-8-gen-3-sm8650-ab,16.0,5400,220.0,6.82,2024
+9-5g-premium-edition-global-dual-sim-td-lte-256gb-le2113,9 5G Premium Edition Global Dual SIM TD-LTE 256GB LE2113,2021-03-29,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,192.0,6.55,2021
+7t-pro-5g-mclaren-edition-global-dual-sim-td-lte-256gb-hd1925,7T Pro 5G McLaren Edition Global Dual SIM TD-LTE 256GB HD1925,2019-12-07,snapdragon-855-plus,12.0,4085,206.0,6.67,2019
+9-pro-5g-uw-td-lte-na-256gb-le2125,9 Pro 5G UW TD-LTE NA 256GB LE2125,2021-03-29,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,197.0,6.69,2021
+7t-pro,7T Pro,2019-12-07,snapdragon-855-plus,12.0,4085,206.0,6.67,2019
+7t-pro-5g-mclaren-edition,OnePlus 7T Pro 5G McLaren Edition,2019-01-01,snapdragon-855,12.0,4085,206.0,6.67,2019
+7t-pro-mclaren-edition-dual-sim-td-lte-cn-256gb-hd1910,7T Pro McLaren Edition Dual SIM TD-LTE CN 256GB HD1910,2019-10-01,snapdragon-855-plus,12.0,4085,206.0,6.67,2019
+nord-ce-5g,OnePlus Nord CE 5G,2021-06-01,0,12.0,4500,170.0,6.43,2021
+9-pro-5g-premium-edition-dual-sim-td-lte-in-256gb-le2121,9 Pro 5G Premium Edition Dual SIM TD-LTE IN 256GB LE2121,2021-03-31,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,197.0,6.69,2021
+nord-2-5g-top-edition-global-dual-sim-td-lte-256gb-dn2103,Nord 2 5G Top Edition Global Dual SIM TD-LTE 256GB DN2103,2021-07-28,mediatek-dimensity-1200-mt6893,12.0,4500,189.0,6.43,2021
+7t-pro-mclaren-edition-global-dual-sim-td-lte-256gb-hd1913,7T Pro McLaren Edition Global Dual SIM TD-LTE 256GB HD1913,2019-10-26,0,12.0,4085,206.0,6.67,2019
+9r,OnePlus 9R,2021-03-01,0,12.0,4500,189.0,6.55,2021
+nord-ce-5g-top-edition-global-dual-sim-td-lte-256gb-eb2103,Nord CE 5G Top Edition Global Dual SIM TD-LTE 256GB EB2103,2021-06-11,qualcomm-snapdragon-750g-5g-sm7225-2-ab,12.0,4500,170.0,6.43,2021
+8-pro-5g-premium-edition-global-dual-sim-td-lte-256gb-in2023,8 Pro 5G Premium Edition Global Dual SIM TD-LTE 256GB IN2023,2020-04-21,qualcomm-snapdragon-865-5g-sm8250,12.0,4510,199.0,6.78,2020
+oneplus-9-pro,OnePlus 9 Pro,2021-03-23,snapdragon-888,12.0,4500,197.0,6.7,2021
+oneplus-9r-5g-premium-edition-dual-sim-td-lte-cn-256gb-le2100-bbk-lemonader,OnePlus 9R 5G Premium Edition Dual SIM TD-LTE CN 256GB LE2100 (BBK LemonadeR),2021-03-01,qualcomm-snapdragon-870-5g-sm8250-ac,12.0,4500,189.0,6.55,2021
+nord-ce3,OnePlus Nord CE3,2023-08-05,qualcomm-snapdragon-782g-5g-sm7325-af,12.0,5000,184.0,,2023
+ace-2-5g-premium-edition-dual-sim-td-lte-cn-256gb-phk110,Ace 2 5G Premium Edition Dual SIM TD-LTE CN 256GB PHK110,2023-02-12,qualcomm-snapdragon,12.0,5000,204.0,6.74,2023
+9rt-5g-12gb-ram-256gb,OnePlus 9RT 5G (12GB RAM + 256GB),2022-01-14,snapdragon-888-plus,12.0,4500,198.5,,2022
+10-pro-5g-premium-edition-dual-sim-td-lte-cn-512gb-ne2210,10 Pro 5G Premium Edition Dual SIM TD-LTE CN 512GB NE2210,2022-03-02,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+nord-2t,OnePlus Nord 2T,2022-05-19,dimensity-1300,12.0,4500,190.0,,2022
+oneplus-11-5g-premium-edition-dual-sim-td-lte-cn-256gb-phb110-bbk-salami,OnePlus 11 5G Premium Edition Dual SIM TD-LTE CN 256GB PHB110 (BBK Salami),2023-01-09,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,12.0,5000,205.0,6.7,2023
+oneplus-11t,OnePlus 11T,2023-01-01,snapdragon-8-gen-2,12.0,5000,202.0,6.7,2023
+11t,OnePlus 11T 128GB,2023-01-01,snapdragon-8-gen-2,12.0,5000,202.0,,2023
+15r,OnePlus 15R 128GB,2023-01-01,snapdragon-8-gen-3,12.0,5000,210.0,,2023
+oneplus-nord-ce-3-5g-premium-edition-dual-sim-td-lte-in-256gb-cph2569-bbk-ziti,OnePlus Nord CE 3 5G Premium Edition Dual SIM TD-LTE IN 256GB CPH2569 (BBK Ziti),2023-07-01,qualcomm-snapdragon-782g-5g-sm7325-af,12.0,5000,184.0,6.7,2023
+nord-2t-5g-premium-edition-global-dual-sim-td-lte-256gb-cph2399,Nord 2T 5G Premium Edition Global Dual SIM TD-LTE 256GB CPH2399,2022-05-01,mediatek-dimensity-1300-mt6893z,12.0,4500,190.0,6.43,2022
+oneplus-ace-2v-5g-premium-edition-dual-sim-td-lte-cn-256gb-php110-bbk-vitamin,OnePlus Ace 2V 5G Premium Edition Dual SIM TD-LTE CN 256GB PHP110 (BBK Vitamin),2023-03-01,mediatek-dimensity-9000-mt6983,12.0,5000,191.5,6.74,2023
+oneplus-12t-5g,OnePlus 12T 5G,2023-01-01,snapdragon-8-gen-2,12.0,5000,200.0,6.7,2023
+oneplus-15r,OnePlus 15R,2023-01-01,snapdragon-8-gen-3,12.0,5000,210.0,6.7,2023
+7-pro-5g,OnePlus 7 Pro 5G,2019-05-01,snapdragon-855,12.0,4000,206.0,6.67,2019
+7-pro,OnePlus 7 Pro 5G 256GB,2019-01-01,snapdragon-855,12.0,4000,206.0,,2019
+9-pro-5g-premium-edition-global-dual-sim-td-lte-256gb-le2123,9 Pro 5G Premium Edition Global Dual SIM TD-LTE 256GB LE2123,2021-03-29,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,197.0,6.69,2021
+9r-5g-premium-edition-dual-sim-td-lte-cn-256gb-le2100,9R 5G Premium Edition Dual SIM TD-LTE CN 256GB LE2100,2021-03-01,qualcomm-snapdragon-870-5g-sm8250-ac,12.0,4500,189.0,6.55,2021
+10,10 Pro 5G Premium Edition Dual SIM TD-LTE CN 512GB NE2210,2022-03-02,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+9-pro-5g-premium-edition-dual-sim-td-lte-cn-256gb-le2120,9 Pro 5G Premium Edition Dual SIM TD-LTE CN 256GB LE2120,2021-04-01,snapdragon-888,12.0,4500,197.0,6.69,2021
+oneplus-9-pro-5g-premium-edition-dual-sim-td-lte-in-256gb-le2121-bbk-lemonadep,OnePlus 9 Pro 5G Premium Edition Dual SIM TD-LTE IN 256GB LE2121 (BBK LemonadeP),2021-03-31,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,197.0,6.69,2021
+oneplus-9-5g-premium-edition-dual-sim-td-lte-in-256gb-le2111-bbk-lemonade,OnePlus 9 5G Premium Edition Dual SIM TD-LTE IN 256GB LE2111 (BBK Lemonade),2021-03-29,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,183.0,6.55,2021
+ace-2022,Ace 5G 2022 Premium Edition Dual SIM TD-LTE CN 256GB PGKM10,2022-04-01,mediatek-dimensity-8100-mt6895z,12.0,4500,186.0,6.7,2022
+9-5g-premium-edition-dual-sim-td-lte-cn-256gb-le2110,9 5G Premium Edition Dual SIM TD-LTE CN 256GB LE2110,2021-04-01,snapdragon-888,12.0,4500,183.0,6.55,2021
+9rt-5g-premium-edition-dual-sim-td-lte-cn-256gb-mt2110,9RT 5G Premium Edition Dual SIM TD-LTE CN 256GB MT2110,2021-10-19,snapdragon-888,12.0,4500,198.5,6.62,2021
+oneplus-9-pro-5g-uw-td-lte-us-256gb-le2127-bbk-lemonadep,OnePlus 9 Pro 5G UW TD-LTE US 256GB LE2127 (BBK LemonadeP),2021-04-02,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,197.0,6.69,2021
+nord-ce,Nord CE,2021-06-11,snapdragon-750g,12.0,4500,170.0,6.43,2021
+oneplus-nord-2-5g-top-edition-global-dual-sim-td-lte-256gb-dn2103-bbk-denniz,OnePlus Nord 2 5G Top Edition Global Dual SIM TD-LTE 256GB DN2103 (BBK Denniz),2021-07-28,mediatek-dimensity-1200-mt6893,12.0,4500,189.0,6.43,2021
+oneplus-9rt-5g-premium-edition-dual-sim-td-lte-cn-256gb-mt2110-bbk-martini,OnePlus 9RT 5G Premium Edition Dual SIM TD-LTE CN 256GB MT2110 (BBK Martini),2021-10-19,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,198.5,6.62,2021
+oneplus-nord-ce-5g-top-edition-global-dual-sim-td-lte-256gb-eb2103-bbk-ebba,OnePlus Nord CE 5G Top Edition Global Dual SIM TD-LTE 256GB EB2103 (BBK Ebba),2021-06-11,qualcomm-snapdragon-750g-5g-sm7225-2-ab,12.0,4500,170.0,6.43,2021
+9r-5g-premium-edition-dual-sim-td-lte-in-256gb-le2101,9R 5G Premium Edition Dual SIM TD-LTE IN 256GB LE2101,2021-04-14,snapdragon-870,12.0,4500,189.0,6.55,2021
+oneplus-nord-ce-5g-top-edition-dual-sim-td-lte-in-256gb-eb2101-bbk-ebba,OnePlus Nord CE 5G Top Edition Dual SIM TD-LTE IN 256GB EB2101 (BBK Ebba),2021-06-21,qualcomm-snapdragon-750g-5g-sm7225-2-ab,12.0,4500,170.0,6.43,2021
+8t-5g-premium-edition-dual-sim-td-lte-na-256gb-kb2005,8T 5G Premium Edition Dual SIM TD-LTE NA 256GB KB2005,2020-10-14,snapdragon-865,12.0,4500,188.0,6.55,2020
+oneplus-8-pro-5g-premium-edition-global-dual-sim-td-lte-256gb-in2023-bbk-instantnoodlep,OnePlus 8 Pro 5G Premium Edition Global Dual SIM TD-LTE 256GB IN2023 (BBK InstantNoodleP),2020-04-21,qualcomm-snapdragon-865-5g-sm8250,12.0,4510,199.0,6.78,2020
+oneplus-8t-5g-premium-edition-dual-sim-td-lte-us-256gb-kb2007-bbk-kebab,OnePlus 8T+ 5G Premium Edition Dual SIM TD-LTE US 256GB KB2007 (BBK Kebab),2020-10-01,qualcomm-snapdragon-865-5g-sm8250,12.0,4500,190.0,6.55,2020
+oneplus-12-5g-standard-edition-dual-sim-td-lte-cn-256gb-pjd110-bbk-waffle,OnePlus 12 5G Standard Edition Dual SIM TD-LTE CN 256GB PJD110 (BBK Waffle),2023-12-11,qualcomm-snapdragon-8-gen-3-sm8650-ab,12.0,5400,220.0,6.82,2023
+oneplus-9-pro-5g-premium-edition-global-dual-sim-td-lte-256gb-le2123-bbk-lemonadep,OnePlus 9 Pro 5G Premium Edition Global Dual SIM TD-LTE 256GB LE2123 (BBK LemonadeP),2021-03-29,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,197.0,6.69,2021
+nord-2t-5g,Oneplus Nord 2T 5G (12GB+256GB),2022-06-20,0,12.0,4500,190.0,6.43,2022
+oneplus-8t,OnePlus 8T,2020-10-14,snapdragon-865,12.0,4500,188.0,6.55,2020
+8-pro-5g-premium-edition-dual-sim-td-lte-in-256gb-in2021,8 Pro 5G Premium Edition Dual SIM TD-LTE IN 256GB IN2021,2020-05-29,snapdragon-865,12.0,4510,199.0,6.78,2020
+oneplus-8-pro-5g-premium-edition-dual-sim-td-lte-in-256gb-in2021-bbk-instantnoodlep,OnePlus 8 Pro 5G Premium Edition Dual SIM TD-LTE IN 256GB IN2021 (BBK InstantNoodleP),2020-05-29,qualcomm-snapdragon-865-5g-sm8250,12.0,4510,199.0,6.78,2020
+oneplus-nord-5g-dual-sim-td-lte-in-256gb-ac2001-bbk-avicii,OnePlus Nord 5G Dual SIM TD-LTE IN 256GB AC2001 (BBK Avicii),2020-08-04,qualcomm-snapdragon-765g-5g-sm7250-ab,12.0,4115,184.0,6.44,2020
+oneplus-8-5g-premium-edition-dual-sim-td-lte-cn-256gb-in2010-bbk-instantnoodle,OnePlus 8 5G Premium Edition Dual SIM TD-LTE CN 256GB IN2010 (BBK InstantNoodle),2020-04-17,qualcomm-snapdragon-865-5g-sm8250,12.0,4300,180.0,6.55,2020
+11-5g-premium-edition-dual-sim-td-lte-cn-256gb-phb110,11 5G Premium Edition Dual SIM TD-LTE CN 256GB PHB110,2023-01-09,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,12.0,5000,205.0,6.7,2023
+oneplus-8-pro-5g-premium-edition-dual-sim-td-lte-na-256gb-in2025-bbk-instantnoodlep,OnePlus 8 Pro 5G Premium Edition Dual SIM TD-LTE NA 256GB IN2025 (BBK InstantNoodleP),2020-04-29,qualcomm-snapdragon-865-5g-sm8250,12.0,4510,199.0,6.78,2020
+8t-5g-premium-edition-global-dual-sim-td-lte-256gb-kb2003,8T 5G Premium Edition Global Dual SIM TD-LTE 256GB KB2003,2020-10-16,snapdragon-865,12.0,4500,188.0,6.55,2020
+8t-5g-premium-edition-dual-sim-td-lte-in-256gb-kb2001,8T 5G Premium Edition Dual SIM TD-LTE IN 256GB KB2001,2020-10-14,snapdragon-865,12.0,4500,188.0,6.55,2020
+ace-pro-5g-premium-edition-dual-sim-td-lte-cn-256gb-pgp110,Ace Pro 5G Premium Edition Dual SIM TD-LTE CN 256GB PGP110,2022-08-01,qualcomm-snapdragon,12.0,4800,203.5,6.7,2022
+10r-5g-2022-150w-premium-edition-dual-sim-td-lte-in-256gb-cph2411,10R 5G 2022 150W Premium Edition Dual SIM TD-LTE IN 256GB CPH2411,2022-05-01,mediatek-dimensity-8100-mt6895z,12.0,4500,186.0,6.7,2022
+10r-5g-2022-80w-premium-edition-dual-sim-td-lte-in-256gb-cph2423,10R 5G 2022 80W Premium Edition Dual SIM TD-LTE IN 256GB CPH2423,2022-05-01,mediatek-dimensity-8100-mt6895z,12.0,5000,188.0,6.7,2022
+10-pro-5g,Oneplus 10 Pro 5G (12GB+256GB),2022-01-13,qualcomm-snapdragon,12.0,5000,200.5,6.7,2022
+12t,OnePlus 12T 5G 256GB,2023-01-01,snapdragon-8-gen-2,12.0,5000,200.0,,2023
+10r,OnePlus 10R,2022-04-01,0,12.0,5000,186.0,6.7,2022
+nord-2t-5g-premium-edition-dual-sim-td-lte-in-256gb-cph2401,Nord 2T 5G Premium Edition Dual SIM TD-LTE IN 256GB CPH2401,2022-05-01,mediatek-dimensity-1300-mt6893z,12.0,4500,190.0,6.43,2022
+13-pro,OnePlus 13 Pro 256GB,2023-01-01,snapdragon-8-gen-2,12.0,5000,215.0,,2023
+8t-5g-premium-edition-dual-sim-td-lte-us-256gb-kb2007,8T+ 5G Premium Edition Dual SIM TD-LTE US 256GB KB2007,2020-10-01,snapdragon-865,12.0,4500,190.0,6.55,2020
+oneplus-8-5g-premium-edition-dual-sim-td-lte-na-256gb-in2015-bbk-instantnoodle,OnePlus 8 5G Premium Edition Dual SIM TD-LTE NA 256GB IN2015 (BBK InstantNoodle),2020-04-21,qualcomm-snapdragon-865-5g-sm8250,12.0,4300,180.0,6.55,2020
+nord-5g-global-dual-sim-td-lte-256gb-ac2003,Nord 5G Global Dual SIM TD-LTE 256GB AC2003,2020-08-04,snapdragon-765,12.0,4115,184.0,6.44,2020
+oneplus-ace-2-5g-premium-edition-dual-sim-td-lte-cn-256gb-phk110-bbk-udon,OnePlus Ace 2 5G Premium Edition Dual SIM TD-LTE CN 256GB PHK110 (BBK Udon),2023-02-12,qualcomm-snapdragon-8-gen-1-5g-sm8475,12.0,5000,204.0,6.74,2023
+oneplus-9-pro-5g-uw-td-lte-na-256gb-le2125-bbk-lemonadep,OnePlus 9 Pro 5G UW TD-LTE NA 256GB LE2125 (BBK LemonadeP),2021-03-29,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,197.0,6.69,2021
+oneplus-9-5g-premium-edition-global-dual-sim-td-lte-256gb-le2113-bbk-lemonade,OnePlus 9 5G Premium Edition Global Dual SIM TD-LTE 256GB LE2113 (BBK Lemonade),2021-03-29,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,192.0,6.55,2021
+8-5g-premium-edition-dual-sim-td-lte-cn-256gb-in2010,8 5G Premium Edition Dual SIM TD-LTE CN 256GB IN2010,2020-04-17,snapdragon-865,12.0,4300,180.0,6.55,2020
+8t,8T,2020-10-01,snapdragon-865,12.0,4500,188.0,6.55,2020
+8-pro-5g-premium-edition-dual-sim-td-lte-cn-256gb-in2020,8 Pro 5G Premium Edition Dual SIM TD-LTE CN 256GB IN2020,2020-04-17,snapdragon-865,12.0,4510,199.0,6.78,2020
+nord-2t-12gb-ram-256gb,OnePlus Nord 2T (12GB RAM + 256GB),2022-07-01,dimensity-1300,12.0,4500,190.0,,2022
+oneplus-9-5g-premium-edition-dual-sim-td-lte-cn-256gb-le2110-bbk-lemonade,OnePlus 9 5G Premium Edition Dual SIM TD-LTE CN 256GB LE2110 (BBK Lemonade),2021-04-01,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,183.0,6.55,2021
+oneplus-9r-5g-premium-edition-dual-sim-td-lte-in-256gb-le2101-bbk-lemonader,OnePlus 9R 5G Premium Edition Dual SIM TD-LTE IN 256GB LE2101 (BBK LemonadeR),2021-04-14,qualcomm-snapdragon-870-5g-sm8250-ac,12.0,4500,189.0,6.55,2021
+oneplus-nord-2-5g-top-edition-dual-sim-td-lte-in-256gb-dn2101-bbk-denniz,OnePlus Nord 2 5G Top Edition Dual SIM TD-LTE IN 256GB DN2101 (BBK Denniz),2021-07-28,mediatek-dimensity-1200-mt6893,12.0,4500,189.0,6.43,2021
+9-5g-premium-edition-dual-sim-td-lte-in-256gb-le2111,9 5G Premium Edition Dual SIM TD-LTE IN 256GB LE2111,2021-03-29,snapdragon-888,12.0,4500,183.0,6.55,2021
+oneplus-13-pro,OnePlus 13 Pro,2023-01-01,snapdragon-8-gen-2,12.0,5000,215.0,6.7,2023
+oneplus-ace-2-pro-5g-standard-edition-dual-sim-td-lte-cn-256gb-pja110-bbk-xigua,OnePlus Ace 2 Pro 5G Standard Edition Dual SIM TD-LTE CN 256GB PJA110 (BBK Xigua),2023-08-24,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,12.0,5000,210.0,6.74,2023
+nord-2-5g-top-edition-dual-sim-td-lte-in-256gb-dn2101,Nord 2 5G Top Edition Dual SIM TD-LTE IN 256GB DN2101,2021-07-28,dimensity-1200,12.0,4500,189.0,6.43,2021
+oneplus-9-pro-5g-premium-edition-dual-sim-td-lte-cn-256gb-le2120-bbk-lemonadep,OnePlus 9 Pro 5G Premium Edition Dual SIM TD-LTE CN 256GB LE2120 (BBK LemonadeP),2021-04-01,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,197.0,6.69,2021
+9-pro-5g-uw-td-lte-us-256gb-le2127,9 Pro 5G UW TD-LTE US 256GB LE2127,2021-04-02,snapdragon-888,12.0,4500,197.0,6.69,2021
+ace-racing,OnePlus Ace Racing,2022-05-01,0,12.0,5000,205.0,6.59,2022
+10-pro-5g-premium-edition-global-dual-sim-td-lte-256gb-ne2213,10 Pro 5G Premium Edition Global Dual SIM TD-LTE 256GB NE2213,2022-04-08,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+10-pro,OnePlus 10 Pro,2022-01-13,snapdragon-8-gen-1,12.0,5000,201.0,,2022
+oneplus-8-pro,OnePlus 8 Pro,2020-04-14,snapdragon-865,12.0,4510,199.0,6.78,2020
+8-pro-5g-premium-edition-dual-sim-td-lte-na-256gb-in2025,8 Pro 5G Premium Edition Dual SIM TD-LTE NA 256GB IN2025,2020-04-29,snapdragon-865,12.0,4510,199.0,6.78,2020
+oneplus-8t-5g-premium-edition-dual-sim-td-lte-na-256gb-kb2005-bbk-kebab,OnePlus 8T 5G Premium Edition Dual SIM TD-LTE NA 256GB KB2005 (BBK Kebab),2020-10-14,qualcomm-snapdragon-865-5g-sm8250,12.0,4500,188.0,6.55,2020
+oneplus-8-5g-premium-edition-global-dual-sim-td-lte-256gb-in2013-bbk-instantnoodle,OnePlus 8 5G Premium Edition Global Dual SIM TD-LTE 256GB IN2013 (BBK InstantNoodle),2020-04-21,qualcomm-snapdragon-865-5g-sm8250,12.0,4300,180.0,6.55,2020
+10r-150w,OnePlus 10R 150W,2022-05-04,0,12.0,4500,186.0,,2022
+ace-5g-2022-premium-edition-dual-sim-td-lte-cn-256gb-pgkm10,Ace 5G 2022 Premium Edition Dual SIM TD-LTE CN 256GB PGKM10,2022-04-01,mediatek-dimensity-8100-mt6895z,12.0,4500,186.0,6.7,2022
+8-5g-premium-edition-global-dual-sim-td-lte-256gb-in2013,8 5G Premium Edition Global Dual SIM TD-LTE 256GB IN2013,2020-04-21,snapdragon-865,12.0,4300,180.0,6.55,2020
+oneplus-8-5g-uw-dual-sim-td-lte-na-in2019-bbk-instantnoodlec,OnePlus 8 5G UW Dual SIM TD-LTE NA IN2019 (BBK InstantNoodleC),2020-04-29,qualcomm-snapdragon-865-5g-sm8250,12.0,4300,150.0,6.55,2020
+10r-2022-80w,10R 5G 2022 80W Premium Edition Dual SIM TD-LTE IN 256GB CPH2423,2022-05-01,mediatek-dimensity-8100-mt6895z,12.0,5000,188.0,6.7,2022
+nord,Nord,2020-08-04,snapdragon-765g,12.0,5000,184.0,6.44,2020
+oneplus-8t-5g-premium-edition-dual-sim-td-lte-in-256gb-kb2001-bbk-kebab,OnePlus 8T 5G Premium Edition Dual SIM TD-LTE IN 256GB KB2001 (BBK Kebab),2020-10-14,qualcomm-snapdragon-865-5g-sm8250,12.0,4500,188.0,6.55,2020
+oneplus-nord-5g-global-dual-sim-td-lte-256gb-ac2003-bbk-avicii,OnePlus Nord 5G Global Dual SIM TD-LTE 256GB AC2003 (BBK Avicii),2020-08-04,qualcomm-snapdragon-765g-5g-sm7250-ab,12.0,4115,184.0,6.44,2020
+oneplus-8-5g-premium-edition-dual-sim-td-lte-in-256gb-in2011-bbk-instantnoodle,OnePlus 8 5G Premium Edition Dual SIM TD-LTE IN 256GB IN2011 (BBK InstantNoodle),2020-05-29,qualcomm-snapdragon-865-5g-sm8250,12.0,4300,180.0,6.55,2020
+8t-cyberpunk-2077-edition,OnePlus 8T Cyberpunk 2077 Edition,2020-01-01,snapdragon-865,12.0,4500,188.0,6.55,2020
+8-5g-premium-edition-dual-sim-td-lte-na-256gb-in2015,8 5G Premium Edition Dual SIM TD-LTE NA 256GB IN2015,2020-04-21,snapdragon-865,12.0,4300,180.0,6.55,2020
+8t-5g-premium-edition-dual-sim-td-lte-cn-256gb-kb2000,8T 5G Premium Edition Dual SIM TD-LTE CN 256GB KB2000,2020-10-13,snapdragon-865,12.0,4500,188.0,6.55,2020
+8,8 5G UW Dual SIM TD-LTE NA IN2019,2020-04-29,qualcomm-snapdragon-865-5g-sm8250,12.0,4300,150.0,6.55,2020
+8t-plus-5g-premium-edition-dual-sim-td-lte-us-256gb-kb2007,8T+ 5G Premium Edition Dual SIM TD-LTE US 256GB KB2007,2020-10-01,qualcomm-snapdragon-865-5g-sm8250,12.0,4500,190.0,6.55,2020
+ace-5g-2022-premium-edition-dual-sim-td-lte-cn-512gb-pgkm10,Ace 5G 2022 Premium Edition Dual SIM TD-LTE CN 512GB PGKM10,2022-04-01,mediatek-dimensity-8100-mt6895z,12.0,4500,186.0,6.7,2022
+oneplus-ace-pro-5g-premium-edition-dual-sim-td-lte-cn-256gb-pgp110-bbk-ovaltine,OnePlus Ace Pro 5G Premium Edition Dual SIM TD-LTE CN 256GB PGP110 (BBK Ovaltine),2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,12.0,4800,203.5,6.7,2022
+oneplus-ace-5g-2022-premium-edition-dual-sim-td-lte-cn-512gb-pgkm10-bbk-pickle,OnePlus Ace 5G 2022 Premium Edition Dual SIM TD-LTE CN 512GB PGKM10 (BBK Pickle),2022-04-01,mediatek-dimensity-8100-mt6895z,12.0,4500,186.0,6.7,2022
+oneplus-10r-5g-2022-150w-premium-edition-dual-sim-td-lte-in-256gb-cph2411-bbk-pickle,OnePlus 10R 5G 2022 150W Premium Edition Dual SIM TD-LTE IN 256GB CPH2411 (BBK Pickle),2022-05-01,mediatek-dimensity-8100-mt6895z,12.0,4500,186.0,6.7,2022
+oneplus-8-pro-mclaren-edition,OnePlus 8 Pro McLaren Edition,2020-01-01,snapdragon-865,12.0,4510,199.0,6.78,2020
+nord-12gb-ram-256gb,OnePlus Nord (12GB RAM + 256GB),2020-07-21,snapdragon-765g,12.0,4115,184.0,,2020
+10-pro-5g-premium-edition-dual-sim-td-lte-na-256gb-ne2215,10 Pro 5G Premium Edition Dual SIM TD-LTE NA 256GB NE2215,2022-06-08,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+9rt-5g-premium-edition-dual-sim-td-lte-in-256gb-mt2111,9RT 5G Premium Edition Dual SIM TD-LTE IN 256GB MT2111,2022-01-16,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,198.5,6.62,2022
+8-5g-premium-edition-dual-sim-td-lte-in-256gb-in2011,8 5G Premium Edition Dual SIM TD-LTE IN 256GB IN2011,2020-05-29,snapdragon-865,12.0,4300,180.0,6.55,2020
+oneplus-8t-cyberpunk-edition,OnePlus 8T Cyberpunk Edition,2020-01-01,snapdragon-865,12.0,4500,188.0,6.55,2020
+oneplus-8t-5g-premium-edition-global-dual-sim-td-lte-256gb-kb2003-bbk-kebab,OnePlus 8T 5G Premium Edition Global Dual SIM TD-LTE 256GB KB2003 (BBK Kebab),2020-10-16,qualcomm-snapdragon-865-5g-sm8250,12.0,4500,188.0,6.55,2020
+10r-2022-150w,10R 5G 2022 150W Premium Edition Dual SIM TD-LTE IN 256GB CPH2411,2022-05-01,mediatek-dimensity-8100-mt6895z,12.0,4500,186.0,6.7,2022
+10-pro-5g-premium-edition-dual-sim-td-lte-cn-256gb-ne2210,10 Pro 5G Premium Edition Dual SIM TD-LTE CN 256GB NE2210,2022-01-13,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+ace-racing-5g-2022-premium-edition-dual-sim-td-lte-cn-256gb-pgz110,Ace Racing 5G 2022 Premium Edition Dual SIM TD-LTE CN 256GB PGZ110,2022-05-01,mediatek-dimensity-8100-mt6895z,12.0,5000,205.0,6.59,2022
+oneplus-9rt-5g-premium-edition-dual-sim-td-lte-in-256gb-mt2111-bbk-martini,OnePlus 9RT 5G Premium Edition Dual SIM TD-LTE IN 256GB MT2111 (BBK Martini),2022-01-16,qualcomm-snapdragon-888-5g-sm8350,12.0,4500,198.5,6.62,2022
+oneplus-10r-5g-2022-80w-premium-edition-dual-sim-td-lte-in-256gb-cph2423-bbk-pickle,OnePlus 10R 5G 2022 80W Premium Edition Dual SIM TD-LTE IN 256GB CPH2423 (BBK Pickle),2022-05-01,mediatek-dimensity-8100-mt6895z,12.0,5000,188.0,6.7,2022
+8-12gb-ram-256gb,OnePlus 8 (12GB RAM + 256GB),2020-04-14,snapdragon-865-plus,12.0,4300,180.0,,2020
+8t-12gb-ram-256gb,OnePlus 8T (12GB RAM + 256GB),2020-10-14,snapdragon-865-plus,12.0,4500,188.0,,2020
+oneplus-nord-2t-5g-premium-edition-dual-sim-td-lte-in-256gb-cph2401-bbk-2399,OnePlus Nord 2T 5G Premium Edition Dual SIM TD-LTE IN 256GB CPH2401 (BBK 2399),2022-05-01,mediatek-dimensity-1300-mt6893z,12.0,4500,190.0,6.43,2022
+oneplus-ace-5g-2022-premium-edition-dual-sim-td-lte-cn-256gb-pgkm10-bbk-pickle,OnePlus Ace 5G 2022 Premium Edition Dual SIM TD-LTE CN 256GB PGKM10 (BBK Pickle),2022-04-01,mediatek-dimensity-8100-mt6895z,12.0,4500,186.0,6.7,2022
+oneplus-10-pro-5g-premium-edition-dual-sim-td-lte-na-256gb-ne2215-bbk-negroni,OnePlus 10 Pro 5G Premium Edition Dual SIM TD-LTE NA 256GB NE2215 (BBK Negroni),2022-06-08,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+oneplus-8t-5g-premium-edition-dual-sim-td-lte-cn-256gb-kb2000-bbk-kebab,OnePlus 8T 5G Premium Edition Dual SIM TD-LTE CN 256GB KB2000 (BBK Kebab),2020-10-13,qualcomm-snapdragon-865-5g-sm8250,12.0,4500,188.0,6.55,2020
+nord-5g-dual-sim-td-lte-in-256gb-ac2001,Nord 5G Dual SIM TD-LTE IN 256GB AC2001,2020-08-04,snapdragon-765,12.0,4115,184.0,6.44,2020
+oneplus-8-pro-5g-premium-edition-dual-sim-td-lte-cn-256gb-in2020-bbk-instantnoodlep,OnePlus 8 Pro 5G Premium Edition Dual SIM TD-LTE CN 256GB IN2020 (BBK InstantNoodleP),2020-04-17,qualcomm-snapdragon-865-5g-sm8250,12.0,4510,199.0,6.78,2020
+10-pro-5g-premium-edition-dual-sim-td-lte-in-256gb-ne2211,10 Pro 5G Premium Edition Dual SIM TD-LTE IN 256GB NE2211,2022-04-06,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+ace-racing-2022,Ace Racing 5G 2022 Premium Edition Dual SIM TD-LTE CN 256GB PGZ110,2022-05-01,mediatek-dimensity-8100-mt6895z,12.0,5000,205.0,6.59,2022
+10t-5g-premium-edition-dual-sim-td-lte-in-256gb-cph2413,10T 5G Premium Edition Dual SIM TD-LTE IN 256GB CPH2413,2022-08-06,qualcomm-snapdragon,12.0,4800,203.5,6.7,2022
+nord-ce-5g-12gb-ram-256gb,OnePlus Nord CE 5G (12GB RAM + 256GB),2021-06-10,snapdragon-750g,12.0,4500,170.0,,2021
+9r-12gb-ram-256gb,OnePlus 9R (12GB RAM + 256GB),2021-03-23,snapdragon-870,12.0,4500,189.0,,2021
+9-pro,Oneplus 9 Pro (12GB RAM),2021-03-30,qualcomm-snapdragon,12.0,4500,197.0,6.7,2021
+oneplus-10-pro-5g-premium-edition-dual-sim-td-lte-in-256gb-ne2211-bbk-negroni,OnePlus 10 Pro 5G Premium Edition Dual SIM TD-LTE IN 256GB NE2211 (BBK Negroni),2022-04-06,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+oneplus-10-pro,OnePlus 10 Pro,2022-03-31,snapdragon-8-gen-1,12.0,5000,200.5,6.7,2022
+oneplus-10t-5g-premium-edition-dual-sim-td-lte-in-256gb-cph2413-bbk-ovaltine,OnePlus 10T 5G Premium Edition Dual SIM TD-LTE IN 256GB CPH2413 (BBK Ovaltine),2022-08-06,qualcomm-snapdragon-8-gen-1-5g-sm8475,12.0,4800,203.5,6.7,2022
+oneplus-nord-2t-5g-premium-edition-global-dual-sim-td-lte-256gb-cph2399-bbk-2399,OnePlus Nord 2T 5G Premium Edition Global Dual SIM TD-LTE 256GB CPH2399 (BBK 2399),2022-05-01,mediatek-dimensity-1300-mt6893z,12.0,4500,190.0,6.43,2022
+oneplus-10-pro-5g-premium-edition-dual-sim-td-lte-cn-256gb-ne2210-bbk-negroni,OnePlus 10 Pro 5G Premium Edition Dual SIM TD-LTE CN 256GB NE2210 (BBK Negroni),2022-01-13,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+oneplus-ace-racing-5g-2022-premium-edition-dual-sim-td-lte-cn-256gb-pgz110,OnePlus Ace Racing 5G 2022 Premium Edition Dual SIM TD-LTE CN 256GB PGZ110,2022-05-01,mediatek-dimensity-8100-mt6895z,12.0,5000,205.0,6.59,2022
+oneplus-10-pro-5g-premium-edition-dual-sim-td-lte-cn-512gb-ne2210-bbk-negroni,OnePlus 10 Pro 5G Premium Edition Dual SIM TD-LTE CN 512GB NE2210 (BBK Negroni),2022-03-02,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+15,OnePlus 15,2025-10-27,snapdragon-8-elite-gen-5,12.0,7300,211.0,,2025
+oneplus-10-pro-5g-premium-edition-global-dual-sim-td-lte-256gb-ne2213-bbk-negroni,OnePlus 10 Pro 5G Premium Edition Global Dual SIM TD-LTE 256GB NE2213 (BBK Negroni),2022-04-08,qualcomm-snapdragon-8-gen-1-5g-sm8450,12.0,5000,200.5,6.7,2022
+8-pro,Oneplus 8 Pro,2020-04-21,qualcomm-snapdragon,12.0,4510,199.0,6.78,2020
+9rt,9RT,2021-10-19,snapdragon-888,12.0,4500,198.5,6.62,2021
+nord-ce-5-5g-12gb-ram-256gb,OnePlus Nord CE 5 5G (12GB RAM + 256GB),2025-07-08,mediatek-dimensity-8350-apex,12.0,7100,199.0,,2025
+13s-12gb-ram-512gb,OnePlus 13s (12GB RAM + 512GB),2025-06-05,snapdragon-8-elite,12.0,5850,185.0,,2025
+7,OnePlus 7,2019-05-14,qualcomm-sm8150-snapdragon-855,12.0,3700,182.0,,2019
+oneplus-9,OnePlus 9,2021-03-23,snapdragon-888,12.0,4500,183.0,6.55,2021
+nord-2,Nord 2,2021-07-28,dimensity-1200,12.0,4500,184.0,6.43,2021
+9-12gb-ram-256gb,OnePlus 9 (12GB RAM + 256GB),2021-03-23,snapdragon-888-plus,12.0,4500,183.0,,2021
+13s-5g,OnePlus 13s 5G,2025-06-05,snapdragon-8-elite,12.0,5850,185.0,,2025
+8-pro-12gb-ram-256gb,OnePlus 8 Pro (12GB RAM + 256GB),2020-04-14,snapdragon-865-plus,12.0,4510,199.0,,2020
+oneplus-13,OnePlus 13,2025-01-07,snapdragon-8-elite,12.0,6000,210.0,6.82,2025
+oneplus-13s,OnePlus 13s,2025-06-05,snapdragon-8-elite,12.0,5850,185.0,6.32,2025
+oneplus-13r,OnePlus 13R,2025-01-07,snapdragon-8-gen-3,12.0,6000,210.0,6.78,2025
+nord-5,Oneplus Nord 5,2025-07-09,qualcomm,12.0,6800,211.0,6.83,2025
+8-pro-mclaren-edition,OnePlus 8 Pro McLaren Edition 256GB,2020-01-01,snapdragon-865,12.0,4510,199.0,,2020
+8t-cyberpunk-edition,OnePlus 8T Cyberpunk Edition 256GB,2020-01-01,snapdragon-865,12.0,4500,188.0,,2020
+7t-pro-5g-mclaren,OnePlus 7T Pro 5G McLaren,2019-10-01,snapdragon-855,12.0,4085,206.0,6.67,2019
+9,Oneplus 9 (12GB/256GB),2021-03-26,qualcomm-snapdragon,12.0,4500,183.0,6.55,2021
+nord-ce-5g-top-edition-dual-sim-td-lte-in-256gb-eb2101,Nord CE 5G Top Edition Dual SIM TD-LTE IN 256GB EB2101,2021-06-21,qualcomm-snapdragon-750g-5g-sm7225-2-ab,12.0,4500,170.0,6.43,2021
+nord-2-5g,OnePlus Nord 2 5G,2021-07-28,mediatek-dimensity-1200-mt6893,12.0,4500,189.0,,2021
+9-pro-12gb-ram-256gb,OnePlus 9 Pro (12GB RAM + 256GB),2021-03-23,snapdragon-888-plus,12.0,4500,197.0,,2021
+7-top-edition-dual-sim-td-lte-cn-256gb-gm1901,7 Top Edition Dual SIM TD-LTE CN 256GB GM1901,2019-06-06,snapdragon-855,12.0,3700,182.0,6.41,2019
+7t-pro-mclaren-edition,7T Pro McLaren Edition,2019-10-01,snapdragon-855-plus,12.0,4085,206.0,6.67,2019
+7-pro-top-edition-dual-sim-td-lte-cn-256gb-gm1910,7 Pro Top Edition Dual SIM TD-LTE CN 256GB GM1910,2019-05-01,snapdragon-855,12.0,4000,206.0,6.67,2019
+nord-6-5g-12gb-ram-256gb,OnePlus Nord 6 5G (12GB RAM +256GB),2026-04-07,qualcomm-snapdragon-8s-gen4,12.0,9000,217.0,,2026
+oneplus-12-5g-standard-edition-dual-sim-td-lte-in-256g-cph2573-bbk-waffle,OnePlus 12 5G Standard Edition Dual SIM TD-LTE IN 256G CPH2573 (BBK Waffle),2024-01-29,qualcomm-snapdragon-8-gen-3-sm8650-ab,12.0,5400,220.0,6.82,2024
+oneplus-12-5g-standard-edition-global-dual-sim-td-lte-256gb-cph2581-bbk-waffle,OnePlus 12 5G Standard Edition Global Dual SIM TD-LTE 256GB CPH2581 (BBK Waffle),2024-01-01,qualcomm-snapdragon-8-gen-3-sm8650-ab,12.0,5400,220.0,6.82,2024
+oneplus-ace-3v-5g-standard-edition-dual-sim-td-lte-cn-512gb-pjf110-bbk-audi,OnePlus Ace 3V 5G Standard Edition Dual SIM TD-LTE CN 512GB PJF110 (BBK Audi),2024-03-26,qualcomm-snapdragon-7-gen-3-5g-sm7675,12.0,5500,200.0,6.74,2024
+oneplus-ace-3-pro-5g-standard-edition-dual-sim-td-lte-cn-256gb-pjx110-bbk-corvette,OnePlus Ace 3 Pro 5G Standard Edition Dual SIM TD-LTE CN 256GB PJX110 (BBK Corvette),2024-07-03,qualcomm-snapdragon-8-gen-3-sm8650-ab,12.0,6100,207.0,6.83,2024
+9rt-5g,OnePlus 9RT 5G,2021-10-01,qualcomm-snapdragon,12.0,4500,198.5,6.62,2021
+oneplus-ace-3v-5g-standard-edition-dual-sim-td-lte-cn-256gb-pjf110-bbk-audi,OnePlus Ace 3V 5G Standard Edition Dual SIM TD-LTE CN 256GB PJF110 (BBK Audi),2024-03-26,qualcomm-snapdragon-7-gen-3-5g-sm7675,12.0,5500,200.0,6.74,2024
+oneplus-12-5g-standard-edition-dual-sim-td-lte-na-256g-cph2583-bbk-waffle,OnePlus 12 5G Standard Edition Dual SIM TD-LTE NA 256G CPH2583 (BBK Waffle),2024-02-06,qualcomm-snapdragon-8-gen-3-sm8650-ab,12.0,5400,220.0,6.82,2024
+oneplus-ace-3-5g-premium-edition-dual-sim-td-lte-cn-256gb-pje110-bbk-aston,OnePlus Ace 3 5G Premium Edition Dual SIM TD-LTE CN 256GB PJE110 (BBK Aston),2024-01-01,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,12.0,5500,207.0,6.78,2024
+6t-mclaren-edition-dual-sim-global-td-lte-a6013-256gb,6T McLaren Edition Dual SIM Global TD-LTE A6013 256GB,2018-12-13,qualcomm-snapdragon-845-sdm845,10.0,3700,185.0,6.41,2018
+6t-mclaren-edition,OnePlus 6T McLaren Edition,2018-01-01,snapdragon-845,10.0,3700,185.0,6.41,2018
+6t-mclaren,OnePlus 6T McLaren,2018-12-01,snapdragon-845,10.0,3700,185.0,6.41,2018
+8-5g,Oneplus 8 5G,2020-04-04,0,8.0,4300,180.0,6.55,2020
+8t-5g-standard-edition-dual-sim-td-lte-in-128gb-kb2001,8T 5G Standard Edition Dual SIM TD-LTE IN 128GB KB2001,2020-10-14,snapdragon-865,8.0,4500,188.0,6.55,2020
+oneplus-8t-5g-standard-edition-dual-sim-td-lte-na-128gb-kb2005-bbk-kebab,OnePlus 8T 5G Standard Edition Dual SIM TD-LTE NA 128GB KB2005 (BBK Kebab),2020-10-14,qualcomm-snapdragon-865-5g-sm8250,8.0,4500,188.0,6.55,2020
+8t-5g-standard-edition-dual-sim-td-lte-cn-128gb-kb2000,8T 5G Standard Edition Dual SIM TD-LTE CN 128GB KB2000,2020-10-13,snapdragon-865,8.0,4500,188.0,6.55,2020
+8t-5g-standard-edition-global-dual-sim-td-lte-128gb-kb2003,8T 5G Standard Edition Global Dual SIM TD-LTE 128GB KB2003,2020-10-16,snapdragon-865,8.0,4500,188.0,6.55,2020
+ace-5g-2022-standard-edition-dual-sim-td-lte-cn-128gb-pgkm10,Ace 5G 2022 Standard Edition Dual SIM TD-LTE CN 128GB PGKM10,2022-04-01,mediatek-dimensity-8100-mt6895z,8.0,4500,186.0,6.7,2022
+10-pro-5g-standard-edition-dual-sim-td-lte-cn-256gb-ne2210,10 Pro 5G Standard Edition Dual SIM TD-LTE CN 256GB NE2210,2022-01-13,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+nord-ce-2-lite-5g-8gb-ram-128gb,OnePlus Nord CE 2 Lite 5G (8GB RAM + 128GB),2022-04-28,snapdragon-695,8.0,5000,195.0,,2022
+8-pro-5g-standard-edition-dual-sim-td-lte-na-128gb-in2025,8 Pro 5G Standard Edition Dual SIM TD-LTE NA 128GB IN2025,2020-04-29,snapdragon-865,8.0,4510,199.0,6.78,2020
+8r,OnePlus 8R 128GB,2020-01-01,snapdragon-865,8.0,4300,192.0,,2020
+oneplus-10-pro-5g-standard-edition-dual-sim-td-lte-cn-256gb-ne2210-bbk-negroni,OnePlus 10 Pro 5G Standard Edition Dual SIM TD-LTE CN 256GB NE2210 (BBK Negroni),2022-01-13,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+oneplus-nord-ce-2-lite-5g-2022-premium-edition-global-dual-sim-td-lte-cph2409-bbk-2381,OnePlus Nord CE 2 Lite 5G 2022 Premium Edition Global Dual SIM TD-LTE CPH2409 (BBK 2381),2022-05-01,qualcomm-snapdragon-695-5g-sm6375,8.0,5000,195.0,6.59,2022
+oneplus-nord-ce-2-5g-premium-edition-global-dual-sim-td-lte-128gb-iv2203-bbk-ivan,OnePlus Nord CE 2 5G Premium Edition Global Dual SIM TD-LTE 128GB IV2203 (BBK Ivan),2022-02-23,mediatek-dimensity-900-mt6877v-za,8.0,4500,173.0,6.43,2022
+oneplus-ace-5g-2022-standard-edition-dual-sim-td-lte-cn-256gb-pgkm10-bbk-pickle,OnePlus Ace 5G 2022 Standard Edition Dual SIM TD-LTE CN 256GB PGKM10 (BBK Pickle),2022-04-01,mediatek-dimensity-8100-mt6895z,8.0,4500,186.0,6.7,2022
+8-5g-t-mobile,8 5G (T-Mobile),2020-01-01,qualcomm-sm8250-snapdragon-865,8.0,4300,180.0,6.55,2020
+oneplus-8-5g-standard-edition-dual-sim-td-lte-cn-128gb-in2010-bbk-instantnoodle,OnePlus 8 5G Standard Edition Dual SIM TD-LTE CN 128GB IN2010 (BBK InstantNoodle),2020-04-17,qualcomm-snapdragon-865-5g-sm8250,8.0,4300,180.0,6.55,2020
+oneplus-nord-5g-dual-sim-td-lte-in-128gb-ac2001-bbk-avicii,OnePlus Nord 5G Dual SIM TD-LTE IN 128GB AC2001 (BBK Avicii),2020-08-04,qualcomm-snapdragon-765g-5g-sm7250-ab,8.0,4115,184.0,6.44,2020
+oneplus-8-5g-standard-edition-global-dual-sim-td-lte-128gb-in2013-bbk-instantnoodle,OnePlus 8 5G Standard Edition Global Dual SIM TD-LTE 128GB IN2013 (BBK InstantNoodle),2020-04-21,qualcomm-snapdragon-865-5g-sm8250,8.0,4300,180.0,6.55,2020
+nord-5g-global-dual-sim-td-lte-128gb-ac2003-oneplus-z,Nord 5G Global Dual SIM TD-LTE 128GB AC2003 / OnePlus Z,2020-08-04,snapdragon-765,8.0,4115,184.0,6.44,2020
+oneplus-nord-5g-global-dual-sim-td-lte-128gb-ac2003-oneplus-z-bbk-avicii,OnePlus Nord 5G Global Dual SIM TD-LTE 128GB AC2003 / OnePlus Z (BBK Avicii),2020-08-04,qualcomm-snapdragon-765g-5g-sm7250-ab,8.0,4115,184.0,6.44,2020
+nord-ce-2-5g-8gb-ram-128gb,OnePlus Nord CE 2 5G (8GB RAM + 128GB),2022-02-17,dimensity-900,8.0,4500,173.0,,2022
+10-pro-5g-standard-edition-global-dual-sim-td-lte-128gb-ne2213,10 Pro 5G Standard Edition Global Dual SIM TD-LTE 128GB NE2213,2022-04-08,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+11-5g-standard-edition-global-dual-sim-td-lte-128gb-cph2449,11 5G Standard Edition Global Dual SIM TD-LTE 128GB CPH2449,2023-02-16,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,8.0,5000,205.0,6.7,2023
+oneplus-8,OnePlus 8,2020-01-01,snapdragon-865,8.0,4300,180.0,6.55,2020
+oneplus-8-5g-standard-edition-dual-sim-td-lte-na-128gb-in2015-bbk-instantnoodle,OnePlus 8 5G Standard Edition Dual SIM TD-LTE NA 128GB IN2015 (BBK InstantNoodle),2020-04-21,qualcomm-snapdragon-865-5g-sm8250,8.0,4300,180.0,6.55,2020
+8t-cyberpunk-2077-limited-edition,OnePlus 8T Cyberpunk 2077 Limited Edition,2020-11-02,snapdragon-865-plus,8.0,4500,188.0,,2020
+8-5g-standard-edition-global-dual-sim-td-lte-128gb-in2013,8 5G Standard Edition Global Dual SIM TD-LTE 128GB IN2013,2020-04-21,snapdragon-865,8.0,4300,180.0,6.55,2020
+oneplus-8-pro-5g-standard-edition-dual-sim-td-lte-na-128gb-in2025-bbk-instantnoodlep,OnePlus 8 Pro 5G Standard Edition Dual SIM TD-LTE NA 128GB IN2025 (BBK InstantNoodleP),2020-04-29,qualcomm-snapdragon-865-5g-sm8250,8.0,4510,199.0,6.78,2020
+8t-5g-standard-edition-dual-sim-td-lte-na-128gb-kb2005,8T 5G Standard Edition Dual SIM TD-LTE NA 128GB KB2005,2020-10-14,snapdragon-865,8.0,4500,188.0,6.55,2020
+8-5g-standard-edition-dual-sim-td-lte-na-128gb-in2015,8 5G Standard Edition Dual SIM TD-LTE NA 128GB IN2015,2020-04-21,snapdragon-865,8.0,4300,180.0,6.55,2020
+oneplus-8-pro-5g-standard-edition-global-dual-sim-td-lte-128gb-in2023-bbk-instantnoodlep,OnePlus 8 Pro 5G Standard Edition Global Dual SIM TD-LTE 128GB IN2023 (BBK InstantNoodleP),2020-04-21,qualcomm-snapdragon-865-5g-sm8250,8.0,4510,199.0,6.78,2020
+nord-ce-2-lite-5g,Oneplus Nord CE 2 Lite 5G (8GB RAM),2022-04-30,qualcomm-snapdragon,8.0,5000,195.0,6.59,2022
+8-5g-standard-edition-dual-sim-td-lte-cn-128gb-in2010,8 5G Standard Edition Dual SIM TD-LTE CN 128GB IN2010,2020-04-17,snapdragon-865,8.0,4300,180.0,6.55,2020
+8-5g-standard-edition-dual-sim-td-lte-in-128gb-in2011,8 5G Standard Edition Dual SIM TD-LTE IN 128GB IN2011,2020-05-29,snapdragon-865,8.0,4300,180.0,6.55,2020
+oneplus-8t-5g-standard-edition-global-dual-sim-td-lte-128gb-kb2003-bbk-kebab,OnePlus 8T 5G Standard Edition Global Dual SIM TD-LTE 128GB KB2003 (BBK Kebab),2020-10-16,qualcomm-snapdragon-865-5g-sm8250,8.0,4500,188.0,6.55,2020
+oneplus-8-pro-5g-premium-edition-dual-sim-td-lte-in-128gb-in2021-bbk-instantnoodlep,OnePlus 8 Pro 5G Premium Edition Dual SIM TD-LTE IN 128GB IN2021 (BBK InstantNoodleP),2020-05-29,qualcomm-snapdragon-865-5g-sm8250,8.0,4510,199.0,6.78,2020
+oneplus-8r,OnePlus 8R,2020-01-01,snapdragon-865,8.0,4300,192.0,6.55,2020
+9rt-5g-standard-edition-dual-sim-td-lte-in-128gb-mt2111,9RT 5G Standard Edition Dual SIM TD-LTE IN 128GB MT2111,2022-01-16,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,198.5,6.62,2022
+10t-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2413,10T 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2413,2022-08-06,qualcomm-snapdragon,8.0,4800,203.5,6.7,2022
+8-pro-5g-premium-edition-dual-sim-td-lte-in-128gb-in2021,8 Pro 5G Premium Edition Dual SIM TD-LTE IN 128GB IN2021,2020-05-29,snapdragon-865,8.0,4510,199.0,6.78,2020
+oneplus-10-pro-5g-standard-edition-dual-sim-td-lte-na-128gb-ne2215-bbk-negroni,OnePlus 10 Pro 5G Standard Edition Dual SIM TD-LTE NA 128GB NE2215 (BBK Negroni),2022-04-14,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+oneplus-10t-5g-standard-edition-global-dual-sim-td-lte-128gb-cph2415-bbk-ovaltine,OnePlus 10T 5G Standard Edition Global Dual SIM TD-LTE 128GB CPH2415 (BBK Ovaltine),2022-08-06,qualcomm-snapdragon-8-gen-1-5g-sm8475,8.0,4800,203.5,6.7,2022
+8-5g-uw-verizon,OnePlus 8 5G UW (Verizon),2020-04-01,snapdragon-865,8.0,4300,180.0,6.55,2020
+oneplus-nord-ce-2,OnePlus Nord CE 2,2022-01-01,dimensity-1200,8.0,4500,173.0,6.43,2022
+oneplus-nord-2t,OnePlus Nord 2T,2022-01-01,dimensity-1300,8.0,4500,190.0,6.43,2022
+oneplus-9rt-5g-standard-edition-dual-sim-td-lte-in-128gb-mt2111-bbk-martini,OnePlus 9RT 5G Standard Edition Dual SIM TD-LTE IN 128GB MT2111 (BBK Martini),2022-01-16,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,198.5,6.62,2022
+oneplus-10t-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2413-bbk-ovaltine,OnePlus 10T 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2413 (BBK Ovaltine),2022-08-06,qualcomm-snapdragon-8-gen-1-5g-sm8475,8.0,4800,203.5,6.7,2022
+oneplus-nord-2t-5g-standard-edition-global-dual-sim-td-lte-128gb-cph2399-bbk-2399,OnePlus Nord 2T 5G Standard Edition Global Dual SIM TD-LTE 128GB CPH2399 (BBK 2399),2022-05-01,mediatek-dimensity-1300-mt6893z,8.0,4500,190.0,6.43,2022
+oneplus-10-pro-5g-standard-edition-dual-sim-td-lte-us-128gb-ne2217-bbk-negroni,OnePlus 10 Pro 5G Standard Edition Dual SIM TD-LTE US 128GB NE2217 (BBK Negroni),2022-04-14,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,209.0,6.7,2022
+oneplus-nord-ce-2-5g-premium-edition-dual-sim-td-lte-in-128gb-iv2201-bbk-ivan,OnePlus Nord CE 2 5G Premium Edition Dual SIM TD-LTE IN 128GB IV2201 (BBK Ivan),2022-02-01,mediatek-dimensity-900-mt6877v-za,8.0,4500,173.0,6.43,2022
+oneplus-10t-5g-standard-edition-td-lte-us-128gb-cph2419-bbk-ovaltine,OnePlus 10T 5G Standard Edition TD-LTE US 128GB CPH2419 (BBK Ovaltine),2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,8.0,4800,203.5,6.7,2022
+8-uw,OnePlus 8 5G UW (Verizon),2020-04-01,snapdragon-865,8.0,4300,180.0,,2020
+oneplus-10t-5g-standard-edition-td-lte-na-128gb-cph2417-bbk-ovaltine,OnePlus 10T 5G Standard Edition TD-LTE NA 128GB CPH2417 (BBK Ovaltine),2022-08-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,8.0,4800,203.5,6.7,2022
+oneplus-10-pro-5g-standard-edition-dual-sim-td-lte-in-128gb-ne2211-bbk-negroni,OnePlus 10 Pro 5G Standard Edition Dual SIM TD-LTE IN 128GB NE2211 (BBK Negroni),2022-04-06,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+oneplus-ace-5g-2022-standard-edition-dual-sim-td-lte-cn-128gb-pgkm10-bbk-pickle,OnePlus Ace 5G 2022 Standard Edition Dual SIM TD-LTE CN 128GB PGKM10 (BBK Pickle),2022-04-01,mediatek-dimensity-8100-mt6895z,8.0,4500,186.0,6.7,2022
+nord-ce5,Oneplus Nord CE5,2025-07-09,0,8.0,5200,199.0,6.77,2025
+nord-ce-5-5g-8gb-ram-256gb,OnePlus Nord CE 5 5G (8GB RAM + 256GB),2025-07-08,mediatek-dimensity-8350-apex,8.0,7100,199.0,,2025
+nord-ce-5-5g,OnePlus Nord CE 5 5G,2025-07-08,mediatek-dimensity-8350-apex,8.0,7100,199.0,,2025
+oneplus-nord-ce-2-lite-5g-2022-premium-edition-dual-sim-td-lte-in-cph2381-bbk-2381,OnePlus Nord CE 2 Lite 5G 2022 Premium Edition Dual SIM TD-LTE IN CPH2381 (BBK 2381),2022-05-01,qualcomm-snapdragon-695-5g-sm6375,8.0,5000,195.0,6.59,2022
+nord-ce-2,Nord CE 2,2022-02-01,dimensity-900,8.0,4500,173.0,6.43,2022
+oneplus-10r,OnePlus 10R,2022-01-01,dimensity-8100,8.0,4500,205.0,6.7,2022
+nord-8gb-ram-128gb,OnePlus Nord (8GB RAM + 128GB),2020-07-21,snapdragon-765g,8.0,4115,184.0,,2020
+8-5g-uw,OnePlus 8 5G UW (Verizon),2020-04-01,qualcomm-snapdragon,8.0,4300,180.0,6.55,2020
+8-8gb-ram-128gb,OnePlus 8 (8GB RAM + 128GB),2020-04-14,snapdragon-865-plus,8.0,4300,180.0,,2020
+oneplus-10-pro-5g-standard-edition-global-dual-sim-td-lte-128gb-ne2213-bbk-negroni,OnePlus 10 Pro 5G Standard Edition Global Dual SIM TD-LTE 128GB NE2213 (BBK Negroni),2022-04-08,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+nord-ce-2-5g-premium-edition-global-dual-sim-td-lte-128gb-iv2203,Nord CE 2 5G Premium Edition Global Dual SIM TD-LTE 128GB IV2203,2022-02-23,mediatek-dimensity-900-mt6877v-za,8.0,4500,173.0,6.43,2022
+ace-racing-5g-2022-standard-edition-dual-sim-td-lte-cn-128gb-pgz110,Ace Racing 5G 2022 Standard Edition Dual SIM TD-LTE CN 128GB PGZ110,2022-05-01,mediatek-dimensity-8100-mt6895z,8.0,5000,205.0,6.59,2022
+oneplus-11-5g-standard-edition-dual-sim-td-lte-na-128gb-cph2451-bbk-salami,OnePlus 11 5G Standard Edition Dual SIM TD-LTE NA 128GB CPH2451 (BBK Salami),2023-02-16,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,8.0,5000,205.0,6.7,2023
+nord-ce-3-lite,OnePlus Nord CE 3 Lite,2023-01-01,snapdragon-695,8.0,5000,195.0,6.72,2023
+oneplus-11r-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2487-bbk-udon,OnePlus 11R 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2487 (BBK Udon),2023-02-01,qualcomm-snapdragon-8-gen-1-5g-sm8475,8.0,5000,204.0,6.74,2023
+oneplus-14,OnePlus 14+,2023-01-01,snapdragon-8-gen-2,8.0,4800,202.0,6.55,2023
+oneplus-nord-ce-3-lite-5g-global-dual-sim-td-lte-256gb-cph2465-bbk-larry,OnePlus Nord CE 3 Lite 5G Global Dual SIM TD-LTE 256GB CPH2465 (BBK Larry),2023-04-11,qualcomm-snapdragon-695-5g-sm6375,8.0,5000,195.0,6.72,2023
+nord-ce-2-5g,OnePlus Nord CE 2 5G,2022-02-17,dimensity-900,8.0,4500,173.0,,2022
+oneplus-nord-x,OnePlus Nord X,2020-01-01,snapdragon-765g,8.0,4000,190.0,6.44,2020
+oneplus-10-pro-5g-standard-edition-dual-sim-td-lte-cn-128gb-ne2210-bbk-negroni,OnePlus 10 Pro 5G Standard Edition Dual SIM TD-LTE CN 128GB NE2210 (BBK Negroni),2022-01-13,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+oneplus-ace-racing-5g-2022-standard-edition-dual-sim-td-lte-cn-128gb-pgz110,OnePlus Ace Racing 5G 2022 Standard Edition Dual SIM TD-LTE CN 128GB PGZ110,2022-05-01,mediatek-dimensity-8100-mt6895z,8.0,5000,205.0,6.59,2022
+oneplus-ace-racing-5g-2022-standard-edition-dual-sim-td-lte-cn-256gb-pgz110,OnePlus Ace Racing 5G 2022 Standard Edition Dual SIM TD-LTE CN 256GB PGZ110,2022-05-01,mediatek-dimensity-8100-mt6895z,8.0,5000,205.0,6.59,2022
+10-pro-5g-standard-edition-dual-sim-td-lte-cn-128gb-ne2210,10 Pro 5G Standard Edition Dual SIM TD-LTE CN 128GB NE2210,2022-01-13,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+oneplus-10r-5g-2022-80w-standard-edition-dual-sim-td-lte-in-128gb-cph2423-bbk-pickle,OnePlus 10R 5G 2022 80W Standard Edition Dual SIM TD-LTE IN 128GB CPH2423 (BBK Pickle),2022-05-01,mediatek-dimensity-8100-mt6895z,8.0,5000,188.0,6.7,2022
+9-5g-standard-edition-global-dual-sim-td-lte-128gb-le2113,9 5G Standard Edition Global Dual SIM TD-LTE 128GB LE2113,2021-03-29,snapdragon-888,8.0,4500,192.0,6.55,2021
+oneplus-9r-5g-standard-edition-dual-sim-td-lte-cn-256gb-le2100-bbk-lemonader,OnePlus 9R 5G Standard Edition Dual SIM TD-LTE CN 256GB LE2100 (BBK LemonadeR),2021-03-01,qualcomm-snapdragon-870-5g-sm8250-ac,8.0,4500,189.0,6.55,2021
+9r-5g,OnePlus 9R 5G,2021-01-01,snapdragon-870,8.0,4500,189.0,6.55,2021
+9-pro-5g-standard-edition-dual-sim-td-lte-cn-128gb-le2120,9 Pro 5G Standard Edition Dual SIM TD-LTE CN 128GB LE2120,2021-04-01,snapdragon-888,8.0,4500,197.0,6.69,2021
+10-pro-5g-standard-edition-dual-sim-td-lte-us-128gb-ne2217,10 Pro 5G Standard Edition Dual SIM TD-LTE US 128GB NE2217,2022-04-14,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,209.0,6.7,2022
+oneplus-nord-ce-3-lite-5g-global-dual-sim-td-lte-128gb-cph2465-bbk-larry,OnePlus Nord CE 3 Lite 5G Global Dual SIM TD-LTE 128GB CPH2465 (BBK Larry),2023-04-11,qualcomm-snapdragon-695-5g-sm6375,8.0,5000,195.0,6.72,2023
+oneplus-nord-3-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2491-bbk-vitamin,OnePlus Nord 3 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2491 (BBK Vitamin),2023-07-01,mediatek-dimensity-9000-mt6983,8.0,5000,193.5,6.74,2023
+oneplus-nord-ce-3-lite-5g-dual-sim-td-lte-in-128gb-cph2467-bbk-larry,OnePlus Nord CE 3 Lite 5G Dual SIM TD-LTE IN 128GB CPH2467 (BBK Larry),2023-04-01,qualcomm-snapdragon-695-5g-sm6375,8.0,5000,195.0,6.72,2023
+14-plus,OnePlus 14+ 128GB,2023-01-01,snapdragon-8-gen-2,8.0,4800,202.0,,2023
+11-5g-standard-edition-dual-sim-td-lte-na-128gb-cph2451,11 5G Standard Edition Dual SIM TD-LTE NA 128GB CPH2451,2023-02-16,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,8.0,5000,205.0,6.7,2023
+nord-ce-3,Oneplus Nord CE 3,2023-08-05,qualcomm-snapdragon,8.0,5000,184.0,6.7,2023
+10t-5g-standard-edition-global-dual-sim-td-lte-128gb-cph2415,10T 5G Standard Edition Global Dual SIM TD-LTE 128GB CPH2415,2022-08-06,qualcomm-snapdragon,8.0,4800,203.5,6.7,2022
+nord-3-5g,Oneplus Nord 3 5G,2023-07-11,0,8.0,5000,193.5,6.74,2023
+nord-n30,OnePlus Nord N30 5G 128GB,2023-01-01,0,8.0,5000,192.0,,2023
+nord-2t-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2401,Nord 2T 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2401,2022-05-01,mediatek-dimensity-1300-mt6893z,8.0,4500,190.0,6.43,2022
+7t,7T,2019-10-11,snapdragon-855-plus,8.0,3800,190.0,6.55,2019
+10-pro-5g-standard-edition-dual-sim-td-lte-in-128gb-ne2211,10 Pro 5G Standard Edition Dual SIM TD-LTE IN 128GB NE2211,2022-04-06,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+nord-ce-2-lite-5g-2022-premium-edition-dual-sim-td-lte-in-cph2381,Nord CE 2 Lite 5G 2022 Premium Edition Dual SIM TD-LTE IN CPH2381,2022-05-01,qualcomm-snapdragon-695-5g-sm6375,8.0,5000,195.0,6.59,2022
+ace-racing-5g-2022-standard-edition-dual-sim-td-lte-cn-256gb-pgz110,Ace Racing 5G 2022 Standard Edition Dual SIM TD-LTE CN 256GB PGZ110,2022-05-01,mediatek-dimensity-8100-mt6895z,8.0,5000,205.0,6.59,2022
+9rt-5g-standard-edition-dual-sim-td-lte-cn-128gb-mt2110,9RT 5G Standard Edition Dual SIM TD-LTE CN 128GB MT2110,2021-10-19,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,198.5,6.62,2021
+7t-pro-standard-edition,7T Pro Standard Edition,2019-10-12,snapdragon-855-plus,8.0,4085,206.0,6.67,2019
+7-premium-edition-global-dual-sim-td-lte-256gb-gm1903,7 Premium Edition Global Dual SIM TD-LTE 256GB GM1903,2019-06-04,snapdragon-855,8.0,3700,182.0,6.41,2019
+nord-ce-5g-premium-edition-dual-sim-td-lte-in-128gb-eb2101,Nord CE 5G Premium Edition Dual SIM TD-LTE IN 128GB EB2101,2021-06-21,qualcomm-snapdragon-750g-5g-sm7225-2-ab,8.0,4500,170.0,6.43,2021
+9-pro-5g-standard-edition-dual-sim-td-lte-cn-256gb-le2120,9 Pro 5G Standard Edition Dual SIM TD-LTE CN 256GB LE2120,2021-04-01,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,197.0,6.69,2021
+7-pro-premium-edition-global-dual-sim-td-lte-256gb-gm1913,7 Pro Premium Edition Global Dual SIM TD-LTE 256GB GM1913,2019-05-01,snapdragon-855,8.0,4000,206.0,6.67,2019
+9r-5g-standard-edition-dual-sim-td-lte-in-128gb-le2101,9R 5G Standard Edition Dual SIM TD-LTE IN 128GB LE2101,2021-04-14,qualcomm-snapdragon-870-5g-sm8250-ac,8.0,4500,189.0,6.55,2021
+nord-ce-5g-8gb-ram-128gb,OnePlus Nord CE 5G (8GB RAM + 128GB),2021-06-10,snapdragon-750g,8.0,4500,170.0,,2021
+9-5g-standard-edition-td-lte-us-128gb-le2117,9 5G Standard Edition TD-LTE US 128GB LE2117,2021-03-29,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,192.0,6.55,2021
+7-pro-premium-edition-dual-sim-td-lte-us-256gb-gm1917,7 Pro Premium Edition Dual SIM TD-LTE US 256GB GM1917,2019-06-03,snapdragon-855,8.0,4000,206.0,6.67,2019
+7t-standard-edition-dual-sim-td-lte-cn-256gb-hd1900,7T Standard Edition Dual SIM TD-LTE CN 256GB HD1900,2019-09-29,snapdragon-855-plus,8.0,3800,190.0,6.55,2019
+7-pro-premium-edition-dual-sim-td-lte-us-256gb-gm1915,7 Pro Premium Edition Dual SIM TD-LTE US 256GB GM1915,2019-05-27,snapdragon-855,8.0,4000,206.0,6.67,2019
+7t-dual-sim-td-lte-na-128gb-hd1905,7T Dual SIM TD-LTE NA 128GB HD1905,2019-10-11,snapdragon-855-plus,8.0,3800,190.0,6.55,2019
+7-pro-5g-premium-edition-global-dual-sim-td-lte-256gb-gm1920,7 Pro 5G Premium Edition Global Dual SIM TD-LTE 256GB GM1920,2019-05-29,snapdragon-855,8.0,4000,206.0,6.67,2019
+7-premium-edition-dual-sim-td-lte-cn-in-256gb-gm1901,7 Premium Edition Dual SIM TD-LTE CN IN 256GB GM1901,2019-06-04,snapdragon-855,8.0,3700,182.0,6.41,2019
+6-dual-sim-global-td-lte-a6003-256gb,6 Dual SIM Global TD-LTE A6003 256GB,2018-05-22,qualcomm-snapdragon-845-sdm845,8.0,3300,177.0,6.28,2018
+9t,OnePlus 9T 128GB,2021-01-01,snapdragon-888,8.0,4500,192.0,,2021
+nord-ce-2-lite-5g-2022-premium-edition-global-dual-sim-td-lte-cph2409,Nord CE 2 Lite 5G 2022 Premium Edition Global Dual SIM TD-LTE CPH2409,2022-05-01,qualcomm-snapdragon-695-5g-sm6375,8.0,5000,195.0,6.59,2022
+nord-n30-5g,OnePlus Nord N30 5G,2023-06-06,snapdragon-695,8.0,5000,195.0,,2023
+nord-2t-5g-standard-edition-global-dual-sim-td-lte-128gb-cph2399,Nord 2T 5G Standard Edition Global Dual SIM TD-LTE 128GB CPH2399,2022-05-01,mediatek-dimensity-1300-mt6893z,8.0,4500,190.0,6.43,2022
+nord-ce-2-lite-5g-8gb-ram-256gb,OnePlus Nord CE 2 Lite 5G (8GB RAM + 256GB),2022-04-28,snapdragon-695,8.0,5000,195.0,,2022
+10r-5g-2022-80w-standard-edition-dual-sim-td-lte-in-128gb-cph2423,10R 5G 2022 80W Standard Edition Dual SIM TD-LTE IN 128GB CPH2423,2022-05-01,mediatek-dimensity-8100-mt6895z,8.0,5000,188.0,6.7,2022
+oneplus-nord-3-5g-standard-edition-global-dual-sim-td-lte-128gb-cph2493-bbk-vitamin,OnePlus Nord 3 5G Standard Edition Global Dual SIM TD-LTE 128GB CPH2493 (BBK Vitamin),2023-07-01,mediatek-dimensity-9000-mt6983,8.0,5000,193.5,6.74,2023
+oneplus-nord-ce-3-lite-5g-dual-sim-td-lte-in-256gb-cph2467-bbk-larry,OnePlus Nord CE 3 Lite 5G Dual SIM TD-LTE IN 256GB CPH2467 (BBK Larry),2023-04-01,qualcomm-snapdragon-695-5g-sm6375,8.0,5000,195.0,6.72,2023
+oneplus-11-5g-standard-edition-global-dual-sim-td-lte-128gb-cph2449-bbk-salami,OnePlus 11 5G Standard Edition Global Dual SIM TD-LTE 128GB CPH2449 (BBK Salami),2023-02-16,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,8.0,5000,205.0,6.7,2023
+nord-ce-2-lite,Nord CE 2 Lite,2022-05-01,snapdragon-695,8.0,5000,195.0,6.59,2022
+11-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2447,11 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2447,2023-02-14,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,8.0,5000,205.0,6.7,2023
+nord-ce-3-lite-5g-8gb-ram-256gb,OnePlus Nord CE 3 Lite 5G (8GB RAM + 256GB),2023-04-04,snapdragon-695,8.0,5000,195.0,,2023
+11r-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2487,11R 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2487,2023-02-01,qualcomm-snapdragon,8.0,5000,204.0,6.74,2023
+nord-ce-2-5g-premium-edition-dual-sim-td-lte-in-128gb-iv2201,Nord CE 2 5G Premium Edition Dual SIM TD-LTE IN 128GB IV2201,2022-02-01,mediatek-dimensity-900-mt6877v-za,8.0,4500,173.0,6.43,2022
+10-pro-5g-standard-edition-dual-sim-td-lte-na-128gb-ne2215,10 Pro 5G Standard Edition Dual SIM TD-LTE NA 128GB NE2215,2022-04-14,qualcomm-snapdragon-8-gen-1-5g-sm8450,8.0,5000,200.5,6.7,2022
+nord-ce-2-2022,Nord CE 2 Lite 5G 2022 Premium Edition Dual SIM TD-LTE IN CPH2381,2022-05-01,qualcomm-snapdragon-695-5g-sm6375,8.0,5000,195.0,6.59,2022
+nord-ce-3-lite-5g,Oneplus Nord CE 3 Lite 5G,2023-04-11,qualcomm-snapdragon,8.0,5000,195.0,6.72,2023
+oneplus-8-pro-5g-standard-edition-dual-sim-td-lte-cn-128gb-in2020-bbk-instantnoodlep,OnePlus 8 Pro 5G Standard Edition Dual SIM TD-LTE CN 128GB IN2020 (BBK InstantNoodleP),2020-04-17,qualcomm-snapdragon-865-5g-sm8250,8.0,4510,199.0,6.78,2020
+10t-5g-standard-edition-td-lte-us-128gb-cph2419,10T 5G Standard Edition TD-LTE US 128GB CPH2419,2022-08-01,qualcomm-snapdragon,8.0,4800,203.5,6.7,2022
+8-pro-5g-standard-edition-dual-sim-td-lte-cn-128gb-in2020,8 Pro 5G Standard Edition Dual SIM TD-LTE CN 128GB IN2020,2020-04-17,snapdragon-865,8.0,4510,199.0,6.78,2020
+nord-5g-dual-sim-td-lte-in-128gb-ac2001,Nord 5G Dual SIM TD-LTE IN 128GB AC2001,2020-08-04,snapdragon-765,8.0,4115,184.0,6.44,2020
+oneplus-8-5g-standard-edition-dual-sim-td-lte-in-128gb-in2011-bbk-instantnoodle,OnePlus 8 5G Standard Edition Dual SIM TD-LTE IN 128GB IN2011 (BBK InstantNoodle),2020-05-29,qualcomm-snapdragon-865-5g-sm8250,8.0,4300,180.0,6.55,2020
+oneplus-8t-5g-standard-edition-dual-sim-td-lte-cn-128gb-kb2000-bbk-kebab,OnePlus 8T 5G Standard Edition Dual SIM TD-LTE CN 128GB KB2000 (BBK Kebab),2020-10-13,qualcomm-snapdragon-865-5g-sm8250,8.0,4500,188.0,6.55,2020
+8-pro-5g-standard-edition-global-dual-sim-td-lte-128gb-in2023,8 Pro 5G Standard Edition Global Dual SIM TD-LTE 128GB IN2023,2020-04-21,snapdragon-865,8.0,4510,199.0,6.78,2020
+ace-5g-2022-standard-edition-dual-sim-td-lte-cn-256gb-pgkm10,Ace 5G 2022 Standard Edition Dual SIM TD-LTE CN 256GB PGKM10,2022-04-01,mediatek-dimensity-8100-mt6895z,8.0,4500,186.0,6.7,2022
+10t-5g-standard-edition-td-lte-na-128gb-cph2417,10T 5G Standard Edition TD-LTE NA 128GB CPH2417,2022-08-01,qualcomm-snapdragon,8.0,4800,203.5,6.7,2022
+oneplus-8t-5g-standard-edition-dual-sim-td-lte-in-128gb-kb2001-bbk-kebab,OnePlus 8T 5G Standard Edition Dual SIM TD-LTE IN 128GB KB2001 (BBK Kebab),2020-10-14,qualcomm-snapdragon-865-5g-sm8250,8.0,4500,188.0,6.55,2020
+oneplus-12r-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2585-bbk-aston,OnePlus 12R 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2585 (BBK Aston),2024-02-06,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,8.0,5500,207.0,6.78,2024
+6t,Oneplus 6T (8GB RAM),2018-11-20,qualcomm-snapdragon,8.0,3700,185.0,6.41,2018
+7t-8gb-ram-256gb,OnePlus 7T (8GB RAM + 256GB),2019-09-26,snapdragon-855-plus,8.0,3800,190.0,,2019
+7-8gb-ram-256gb,OnePlus 7 (8GB RAM + 256GB),2019-05-14,snapdragon-855-plus,8.0,3700,182.0,,2019
+9-pro-5g-standard-edition-global-dual-sim-td-lte-128gb-le2123,9 Pro 5G Standard Edition Global Dual SIM TD-LTE 128GB LE2123,2021-03-29,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,197.0,6.69,2021
+6-dual-sim-global-td-lte-a6003-128gb,6 Dual SIM Global TD-LTE A6003 128GB,2018-05-22,qualcomm-snapdragon-845-sdm845,8.0,3300,177.0,6.28,2018
+6-8gb-ram-128gb,OnePlus 6 (8GB RAM + 128GB),2018-01-01,snapdragon-845,8.0,3300,177.0,,2018
+6t-premium-edition-dual-sim-global-td-lte-a6013-256gb,6T Premium Edition Dual SIM Global TD-LTE A6013 256GB,2018-11-06,snapdragon-845,8.0,3700,185.0,6.41,2018
+6t-premium-edition-dual-sim-global-td-lte-a6013-128gb,6T Premium Edition Dual SIM Global TD-LTE A6013 128GB,2018-11-06,qualcomm-snapdragon-845-sdm845,8.0,3700,185.0,6.41,2018
+oneplus-12r-5g-standard-edition-dual-sim-td-lte-in-256gb-cph2585-bbk-aston,OnePlus 12R 5G Standard Edition Dual SIM TD-LTE IN 256GB CPH2585 (BBK Aston),2024-02-06,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,8.0,5500,207.0,6.78,2024
+6-dual-sim-td-lte-apac-a6000-128gb,6 Dual SIM TD-LTE APAC A6000 128GB,2018-05-22,snapdragon-845,8.0,3300,177.0,6.28,2018
+6t-premium-edition-dual-sim-td-lte-cn-in-a6010-256gb,6T Premium Edition Dual SIM TD-LTE CN IN A6010 256GB,2018-11-06,snapdragon-845,8.0,3700,185.0,6.41,2018
+nord-ce-6-lite-5g-8gb-ram-128gb,OnePlus Nord CE 6 Lite 5G (8GB RAM + 128GB),2026-05-07,mediatek-dimensity-7400-apex,8.0,7000,208.0,,2026
+nord-ce-6-lite-5g-8gb-ram-256gb,OnePlus Nord CE 6 Lite 5G (8GB RAM + 256GB),2026-05-07,mediatek-dimensity-7400-apex,8.0,7000,208.0,,2026
+nord-ce-6-5g-8gb-ram-256gb,OnePlus Nord CE 6 5G (8GB RAM + 256GB),2026-05-07,qualcomm-snapdragon-7s-gen4,8.0,8000,215.0,,2026
+oneplus-nord-ce-4-lite-5g-dual-sim-td-lte-eu-v2-256gb-cph2621-bbk-camry,OnePlus Nord CE 4 Lite 5G Dual SIM TD-LTE EU V2 256GB CPH2621 (BBK Camry),2024-07-02,qualcomm-snapdragon-695-5g-sm6375,8.0,5110,191.0,6.67,2024
+oneplus-nord-ce-4-lite-5g-dual-sim-td-lte-in-v1-256gb-cph2619-bbk-camry,OnePlus Nord CE 4 Lite 5G Dual SIM TD-LTE IN V1 256GB CPH2619 (BBK Camry),2024-06-01,qualcomm-snapdragon-695-5g-sm6375,8.0,5500,191.0,6.67,2024
+nord-ce-4-lite-5g,OnePlus Nord CE 4 Lite 5G,2024-01-01,snapdragon-695,8.0,5500,191.0,,2024
+6-marvel-avengers-limited-edition,OnePlus 6 Marvel Avengers Limited Edition,2018-01-01,snapdragon-845,8.0,3300,177.0,,2018
+6t-8gb-ram-256gb,OnePlus 6T (8GB RAM + 256GB),2018-10-30,snapdragon-845,8.0,3700,185.0,,2018
+oneplus-nord-ce-4-lite-5g-dual-sim-td-lte-in-v1-128gb-cph2619-bbk-camry,OnePlus Nord CE 4 Lite 5G Dual SIM TD-LTE IN V1 128GB CPH2619 (BBK Camry),2024-06-01,qualcomm-snapdragon-695-5g-sm6375,8.0,5500,191.0,6.67,2024
+nord-ce4,Oneplus Nord CE4,2024-04-04,qualcomm-snapdragon,8.0,5500,186.0,6.7,2024
+oneplus-5-special-edition,OnePlus 5 Special Edition,2017-01-01,snapdragon-835,8.0,3300,155.0,5.5,2017
+9-5g-standard-edition-dual-sim-td-lte-in-128gb-le2111,9 5G Standard Edition Dual SIM TD-LTE IN 128GB LE2111,2021-03-29,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,183.0,6.55,2021
+nord-2-5g-premium-edition-global-dual-sim-td-lte-128gb-dn2103,Nord 2 5G Premium Edition Global Dual SIM TD-LTE 128GB DN2103,2021-07-28,mediatek-dimensity-1200-mt6893,8.0,4500,189.0,6.43,2021
+oneplus-nord-ce-4-lite-5g-global-dual-sim-td-lte-v2-256gb-cph2621-bbk-camry,OnePlus Nord CE 4 Lite 5G Global Dual SIM TD-LTE V2 256GB CPH2621 (BBK Camry),2024-07-02,qualcomm-snapdragon-695-5g-sm6375,8.0,5500,191.0,6.67,2024
+nord-ce-4-lite-5g-8gb-ram-256gb,OnePlus Nord CE 4 Lite 5G (8GB RAM + 256GB),2024-01-01,snapdragon-695,8.0,5500,191.0,,2024
+oneplus-12r-5g-standard-edition-dual-sim-td-lte-na-128gb-cph2611-bbk-aston,OnePlus 12R 5G Standard Edition Dual SIM TD-LTE NA 128GB CPH2611 (BBK Aston),2024-02-13,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,8.0,5500,207.0,6.78,2024
+7t-standard-edition,7T Standard Edition,2019-09-29,snapdragon-855-plus,8.0,3800,190.0,6.55,2019
+7t-standard-edition-dual-sim-td-lte-cn-in-128gb-hd1901,7T Standard Edition Dual SIM TD-LTE CN IN 128GB HD1901,2019-09-29,snapdragon-855-plus,8.0,3800,190.0,6.55,2019
+9-5g-standard-edition-dual-sim-td-lte-cn-128gb-le2110,9 5G Standard Edition Dual SIM TD-LTE CN 128GB LE2110,2021-04-01,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,183.0,6.55,2021
+7t-standard-edition-dual-sim-td-lte-eu-128gb-hd1903,7T Standard Edition Dual SIM TD-LTE EU 128GB HD1903,2019-10-18,snapdragon-855-plus,8.0,3800,190.0,6.55,2019
+7t-pro-standard-edition-dual-sim-td-lte-cn-256gb-hd1910,7T Pro Standard Edition Dual SIM TD-LTE CN 256GB HD1910,2019-10-12,snapdragon-855-plus,8.0,4085,206.0,6.67,2019
+7t-standard-edition-dual-sim-td-lte-cn-in-256gb-hd1901,7T Standard Edition Dual SIM TD-LTE CN IN 256GB HD1901,2019-09-29,snapdragon-855-plus,8.0,3800,190.0,6.55,2019
+nord-2-5g-premium-edition-dual-sim-td-lte-in-128gb-dn2101,Nord 2 5G Premium Edition Dual SIM TD-LTE IN 128GB DN2101,2021-07-28,mediatek-dimensity-1200-mt6893,8.0,4500,184.0,6.43,2021
+9-5g-standard-edition-td-lte-na-128gb-le2115,9 5G Standard Edition TD-LTE NA 128GB LE2115,2021-03-29,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,192.0,6.55,2021
+nord-ce-5g-premium-edition-global-dual-sim-td-lte-128gb-eb2103,Nord CE 5G Premium Edition Global Dual SIM TD-LTE 128GB EB2103,2021-06-11,qualcomm-snapdragon-750g-5g-sm7225-2-ab,8.0,4500,170.0,6.43,2021
+7t-pro-standard-edition-global-dual-sim-td-lte-256gb-hd1913,7T Pro Standard Edition Global Dual SIM TD-LTE 256GB HD1913,2019-10-12,snapdragon-855-plus,8.0,4085,206.0,6.67,2019
+7-pro-premium-edition-dual-sim-td-lte-cn-256gb-gm1910,7 Pro Premium Edition Dual SIM TD-LTE CN 256GB GM1910,2019-05-16,qualcomm-snapdragon-855-sm8150,8.0,4000,206.0,6.67,2019
+9-pro-5g-standard-edition-dual-sim-td-lte-in-128gb-le2121,9 Pro 5G Standard Edition Dual SIM TD-LTE IN 128GB LE2121,2021-03-31,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,197.0,6.69,2021
+6t-8gb-ram-128gb,OnePlus 6T (8GB RAM + 128GB),2018-10-30,snapdragon-845,8.0,3700,185.0,,2018
+6,OnePlus 6,2018-05-16,qualcomm-sdm845-snapdragon-845,8.0,3300,177.0,,2018
+5t,5T,2017-01-01,qualcomm-msm8998-snapdragon-835,8.0,3300,162.0,6.01,2017
+oneplus-9-pro-5g-standard-edition-dual-sim-td-lte-cn-256gb-le2120-bbk-lemonadep,OnePlus 9 Pro 5G Standard Edition Dual SIM TD-LTE CN 256GB LE2120 (BBK LemonadeP),2021-04-01,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,197.0,6.69,2021
+oneplus-9t,OnePlus 9T,2021-01-01,snapdragon-888,8.0,4500,192.0,6.55,2021
+oneplus-nord-ce-5g-premium-edition-global-dual-sim-td-lte-128gb-eb2103-bbk-ebba,OnePlus Nord CE 5G Premium Edition Global Dual SIM TD-LTE 128GB EB2103 (BBK Ebba),2021-06-11,qualcomm-snapdragon-750g-5g-sm7225-2-ab,8.0,4500,170.0,6.43,2021
+oneplus-9-pro-5g-standard-edition-global-dual-sim-td-lte-128gb-le2123-bbk-lemonadep,OnePlus 9 Pro 5G Standard Edition Global Dual SIM TD-LTE 128GB LE2123 (BBK LemonadeP),2021-03-29,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,197.0,6.69,2021
+oneplus-nord-2-5g-premium-edition-global-dual-sim-td-lte-128gb-dn2103-bbk-denniz,OnePlus Nord 2 5G Premium Edition Global Dual SIM TD-LTE 128GB DN2103 (BBK Denniz),2021-07-28,mediatek-dimensity-1200-mt6893,8.0,4500,189.0,6.43,2021
+nord-x,OnePlus Nord X 128GB,2020-01-01,snapdragon-765g,8.0,4000,190.0,,2020
+oneplus-11-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2447-bbk-salami,OnePlus 11 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2447 (BBK Salami),2023-02-14,qualcomm-snapdragon-8-gen-2-5g-sm8550-ab,8.0,5000,205.0,6.7,2023
+oneplus-nord-ce-3-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2569-bbk-ziti,OnePlus Nord CE 3 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2569 (BBK Ziti),2023-07-01,qualcomm-snapdragon-782g-5g-sm7325-af,8.0,5000,184.0,6.7,2023
+oneplus-9-5g-standard-edition-dual-sim-td-lte-in-128gb-le2111-bbk-lemonade,OnePlus 9 5G Standard Edition Dual SIM TD-LTE IN 128GB LE2111 (BBK Lemonade),2021-03-29,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,183.0,6.55,2021
+oneplus-9rt-5g-standard-edition-dual-sim-td-lte-cn-256gb-mt2110-bbk-martini,OnePlus 9RT 5G Standard Edition Dual SIM TD-LTE CN 256GB MT2110 (BBK Martini),2021-10-19,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,198.5,6.62,2021
+oneplus-9r-5g-standard-edition-dual-sim-td-lte-cn-128gb-le2100-bbk-lemonader,OnePlus 9R 5G Standard Edition Dual SIM TD-LTE CN 128GB LE2100 (BBK LemonadeR),2021-03-01,qualcomm-snapdragon-870-5g-sm8250-ac,8.0,4500,189.0,6.55,2021
+oneplus-nord-ce-5g-premium-edition-dual-sim-td-lte-in-128gb-eb2101-bbk-ebba,OnePlus Nord CE 5G Premium Edition Dual SIM TD-LTE IN 128GB EB2101 (BBK Ebba),2021-06-21,qualcomm-snapdragon-750g-5g-sm7225-2-ab,8.0,4500,170.0,6.43,2021
+oneplus-9-pro-5g-standard-edition-dual-sim-td-lte-cn-128gb-le2120-bbk-lemonadep,OnePlus 9 Pro 5G Standard Edition Dual SIM TD-LTE CN 128GB LE2120 (BBK LemonadeP),2021-04-01,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,197.0,6.69,2021
+oneplus-9-pro-5g-standard-edition-dual-sim-td-lte-in-128gb-le2121-bbk-lemonadep,OnePlus 9 Pro 5G Standard Edition Dual SIM TD-LTE IN 128GB LE2121 (BBK LemonadeP),2021-03-31,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,197.0,6.69,2021
+oneplus-9r-5g-standard-edition-dual-sim-td-lte-in-128gb-le2101-bbk-lemonader,OnePlus 9R 5G Standard Edition Dual SIM TD-LTE IN 128GB LE2101 (BBK LemonadeR),2021-04-14,qualcomm-snapdragon-870-5g-sm8250-ac,8.0,4500,189.0,6.55,2021
+oneplus-nord-2t-5g-standard-edition-dual-sim-td-lte-in-128gb-cph2401-bbk-2399,OnePlus Nord 2T 5G Standard Edition Dual SIM TD-LTE IN 128GB CPH2401 (BBK 2399),2022-05-01,mediatek-dimensity-1300-mt6893z,8.0,4500,190.0,6.43,2022
+oneplus-9-5g-standard-edition-td-lte-us-128gb-le2117-bbk-lemonade,OnePlus 9 5G Standard Edition TD-LTE US 128GB LE2117 (BBK Lemonade),2021-03-29,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,192.0,6.55,2021
+oneplus-9-5g-standard-edition-td-lte-na-128gb-le2115-bbk-lemonade,OnePlus 9 5G Standard Edition TD-LTE NA 128GB LE2115 (BBK Lemonade),2021-03-29,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,192.0,6.55,2021
+9rt-5g-standard-edition-dual-sim-td-lte-cn-256gb-mt2110,9RT 5G Standard Edition Dual SIM TD-LTE CN 256GB MT2110,2021-10-19,snapdragon-888,8.0,4500,198.5,6.62,2021
+9r-5g-standard-edition-dual-sim-td-lte-cn-256gb-le2100,9R 5G Standard Edition Dual SIM TD-LTE CN 256GB LE2100,2021-03-01,snapdragon-870,8.0,4500,189.0,6.55,2021
+oneplus-9-5g-standard-edition-dual-sim-td-lte-cn-128gb-le2110-bbk-lemonade,OnePlus 9 5G Standard Edition Dual SIM TD-LTE CN 128GB LE2110 (BBK Lemonade),2021-04-01,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,183.0,6.55,2021
+9r-5g-standard-edition-dual-sim-td-lte-cn-128gb-le2100,9R 5G Standard Edition Dual SIM TD-LTE CN 128GB LE2100,2021-03-01,snapdragon-870,8.0,4500,189.0,6.55,2021
+oneplus-9-5g-standard-edition-global-dual-sim-td-lte-128gb-le2113-bbk-lemonade,OnePlus 9 5G Standard Edition Global Dual SIM TD-LTE 128GB LE2113 (BBK Lemonade),2021-03-29,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,192.0,6.55,2021
+oneplus-9rt-5g-standard-edition-dual-sim-td-lte-cn-128gb-mt2110-bbk-martini,OnePlus 9RT 5G Standard Edition Dual SIM TD-LTE CN 128GB MT2110 (BBK Martini),2021-10-19,qualcomm-snapdragon-888-5g-sm8350,8.0,4500,198.5,6.62,2021
+9rt-5g-8gb-ram-256gb,OnePlus 9RT 5G (8GB RAM + 256GB),2021-10-13,snapdragon-888-plus,8.0,4500,198.5,,2021
+nord-ce4-lite,OnePlus Nord CE4 Lite (India),2024-06-01,snapdragon-695,8.0,5500,191.0,6.67,2024
+oneplus-nord-2-5g-premium-edition-dual-sim-td-lte-in-128gb-dn2101-bbk-denniz,OnePlus Nord 2 5G Premium Edition Dual SIM TD-LTE IN 128GB DN2101 (BBK Denniz),2021-07-28,mediatek-dimensity-1200-mt6893,8.0,4500,184.0,6.43,2021
+5t-star-wars-limited-edition,OnePlus 5T Star Wars Limited Edition,2017-01-01,snapdragon-835,8.0,3300,162.0,,2017
+5-special-edition,OnePlus 5 Special Edition 128GB,2017-01-01,snapdragon-835,8.0,3300,155.0,,2017
+5,OnePlus 5,2017-06-01,snapdragon-835,8.0,3300,153.0,5.5,2017
+oneplus-7-pro,OnePlus 7 Pro,2019-05-14,snapdragon-855,6.0,4000,206.0,6.67,2019
+oneplus-7,OnePlus 7,2019-05-14,snapdragon-855,6.0,3700,182.0,6.41,2019
+nord-n10-5g-td-lte-na-128gb-be2026,Nord N10 5G TD-LTE NA 128GB BE2026,2021-01-14,qualcomm-snapdragon-690-5g-sm6350,6.0,4300,190.0,6.49,2021
+nord-2-5g-standard-edition-dual-sim-td-lte-in-128gb-dn2101,Nord 2 5G Standard Edition Dual SIM TD-LTE IN 128GB DN2101,2021-08-29,mediatek-dimensity-1200-mt6893,6.0,4500,189.0,6.43,2021
+nord-ce-5g-standard-edition-dual-sim-td-lte-in-128gb-eb2101,Nord CE 5G Standard Edition Dual SIM TD-LTE IN 128GB EB2101,2021-06-21,qualcomm-snapdragon-750g-5g-sm7225-2-ab,6.0,4500,170.0,6.43,2021
+7-standard-edition-global-dual-sim-td-lte-128gb-gm1903,7 Standard Edition Global Dual SIM TD-LTE 128GB GM1903,2019-06-04,qualcomm-snapdragon-855-sm8150,6.0,3700,182.0,6.41,2019
+nord-n20-5g-2022-td-lte-us-v6-128gb-gn2200,Nord N20 5G 2022 TD-LTE US V6 128GB GN2200,2022-04-28,qualcomm-snapdragon-695-5g-sm6375,6.0,4500,180.0,6.43,2022
+nord-n10-5g-td-lte-us-128gb-be2028,Nord N10 5G TD-LTE US 128GB BE2028,2021-01-14,qualcomm-snapdragon-690-5g-sm6350,6.0,4300,190.0,6.49,2021
+oneplus-nord-5g-dual-sim-td-lte-in-64gb-ac2001-bbk-avicii,OnePlus Nord 5G Dual SIM TD-LTE IN 64GB AC2001 (BBK Avicii),2020-09-01,qualcomm-snapdragon-765g-5g-sm7250-ab,6.0,4115,184.0,6.44,2020
+nord-n20-5g-2022-td-lte-na-v5-128gb-cph2459,Nord N20 5G 2022 TD-LTE NA V5 128GB CPH2459,2022-04-28,qualcomm-snapdragon-695-5g-sm6375,6.0,4500,173.0,6.43,2022
+oneplus-nord-n10-5g-global-dual-sim-td-lte-128gb-be2029-bbk-billie,OnePlus Nord N10 5G Global Dual SIM TD-LTE 128GB BE2029 (BBK Billie),2020-11-21,qualcomm-snapdragon-690-5g-sm6350,6.0,4300,190.0,6.49,2020
+nord-n10-5g,Oneplus Nord N10 5G,2020-11-21,0,6.0,4300,190.0,6.49,2020
+nord-n10-5g-global-dual-sim-td-lte-128gb-be2029,Nord N10 5G Global Dual SIM TD-LTE 128GB BE2029,2020-11-21,snapdragon-690,6.0,4300,190.0,6.49,2020
+oneplus-nord-1,OnePlus Nord 1,2020-01-01,snapdragon-765g,6.0,4115,184.0,6.44,2020
+nord-5g-dual-sim-td-lte-in-64gb-ac2001,Nord 5G Dual SIM TD-LTE IN 64GB AC2001,2020-09-01,snapdragon-765,6.0,4115,184.0,6.44,2020
+oneplus-7r,OnePlus 7R,2020-01-01,snapdragon-855,6.0,3700,190.0,6.41,2020
+nord-ce-2-lite-5g-2022-standard-edition-global-dual-sim-td-lte-cph2409,Nord CE 2 Lite 5G 2022 Standard Edition Global Dual SIM TD-LTE CPH2409,2022-05-01,qualcomm-snapdragon-695-5g-sm6375,6.0,5000,195.0,6.59,2022
+oneplus-nord-n20-5g-2022-td-lte-na-v5-128gb-cph2459-bbk-2343,OnePlus Nord N20 5G 2022 TD-LTE NA V5 128GB CPH2459 (BBK 2343),2022-04-28,qualcomm-snapdragon-695-5g-sm6375,6.0,4500,173.0,6.43,2022
+nord-ce-2-lite-5g-2022-standard-edition-dual-sim-td-lte-in-cph2381,Nord CE 2 Lite 5G 2022 Standard Edition Dual SIM TD-LTE IN CPH2381,2022-05-01,qualcomm-snapdragon-695-5g-sm6375,6.0,5000,195.0,6.59,2022
+nord-n20-5g,OnePlus Nord N20 5G,2022-04-28,snapdragon-695,6.0,4500,173.0,,2022
+nord-ce-2-5g-standard-edition-dual-sim-td-lte-in-128gb-iv2201,Nord CE 2 5G Standard Edition Dual SIM TD-LTE IN 128GB IV2201,2022-02-01,mediatek-dimensity-900-mt6877v-za,6.0,4500,173.0,6.43,2022
+nord-n20,Nord N20,2022-04-28,snapdragon-695,6.0,4500,173.0,6.43,2022
+nord-n10,Nord N10,2020-11-21,snapdragon-690,6.0,4300,190.0,6.49,2020
+nord-1,OnePlus Nord 1 128GB,2020-01-01,snapdragon-765g,6.0,4115,184.0,,2020
+3t,Oneplus 3T,2016-11-10,qualcomm-msm8996-snapdragon-821,6.0,3400,158.0,5.5,2016
+7-pro-standard-edition-dual-sim-td-lte-cn-128gb-gm1910,7 Pro Standard Edition Dual SIM TD-LTE CN 128GB GM1910,2019-05-01,qualcomm-snapdragon-855-sm8150,6.0,4000,206.0,6.67,2019
+oneplus-nord-2-5g-standard-edition-dual-sim-td-lte-in-128gb-dn2101-bbk-denniz,OnePlus Nord 2 5G Standard Edition Dual SIM TD-LTE IN 128GB DN2101 (BBK Denniz),2021-08-29,mediatek-dimensity-1200-mt6893,6.0,4500,189.0,6.43,2021
+oneplus-nord-n10-5g-td-lte-us-128gb-be2028-bbk-billie,OnePlus Nord N10 5G TD-LTE US 128GB BE2028 (BBK Billie),2021-01-14,qualcomm-snapdragon-690-5g-sm6350,6.0,4300,190.0,6.49,2021
+7-pro-premium-edition-global-dual-sim-td-lte-128gb-gm1913,7 Pro Premium Edition Global Dual SIM TD-LTE 128GB GM1913,2019-05-01,qualcomm-snapdragon-855-sm8150,6.0,4000,206.0,6.67,2019
+oneplus-nord-ce-2-lite-5g-2022-standard-edition-dual-sim-td-lte-in-cph2381-bbk-2381,OnePlus Nord CE 2 Lite 5G 2022 Standard Edition Dual SIM TD-LTE IN CPH2381 (BBK 2381),2022-05-01,qualcomm-snapdragon-695-5g-sm6375,6.0,5000,195.0,6.59,2022
+oneplus-nord-n10-5g-td-lte-na-128gb-be2026-bbk-billie,OnePlus Nord N10 5G TD-LTE NA 128GB BE2026 (BBK Billie),2021-01-14,qualcomm-snapdragon-690-5g-sm6350,6.0,4300,190.0,6.49,2021
+oneplus-nord-ce-2-5g-standard-edition-dual-sim-td-lte-in-128gb-iv2201-bbk-ivan,OnePlus Nord CE 2 5G Standard Edition Dual SIM TD-LTE IN 128GB IV2201 (BBK Ivan),2022-02-01,mediatek-dimensity-900-mt6877v-za,6.0,4500,173.0,6.43,2022
+oneplus-nord-ce-2-lite,OnePlus Nord CE 2 Lite,2022-01-01,dimensity-900,6.0,5000,195.0,6.59,2022
+oneplus-nord-n20-5g-2022-td-lte-us-v6-128gb-gn2200-bbk-2343,OnePlus Nord N20 5G 2022 TD-LTE US V6 128GB GN2200 (BBK 2343),2022-04-28,qualcomm-snapdragon-695-5g-sm6375,6.0,4500,180.0,6.43,2022
+oneplus-nord-ce-2-lite-5g-2022-standard-edition-global-dual-sim-td-lte-cph2409-bbk-2381,OnePlus Nord CE 2 Lite 5G 2022 Standard Edition Global Dual SIM TD-LTE CPH2409 (BBK 2381),2022-05-01,qualcomm-snapdragon-695-5g-sm6375,6.0,5000,195.0,6.59,2022
+7r,OnePlus 7R 128GB,2020-01-01,snapdragon-855,6.0,3700,190.0,,2020
+6-dual-sim-td-lte-apac-a6000-64gb,6 Dual SIM TD-LTE APAC A6000 64GB,2018-05-22,snapdragon-845,6.0,3300,177.0,6.28,2018
+7-pro-standard-edition-dual-sim-td-lte-in-128gb-gm1911,7 Pro Standard Edition Dual SIM TD-LTE IN 128GB GM1911,2019-05-16,qualcomm-snapdragon-855-sm8150,6.0,4000,206.0,6.67,2019
+oneplus-nord-ce-5g-standard-edition-dual-sim-td-lte-in-128gb-eb2101-bbk-ebba,OnePlus Nord CE 5G Standard Edition Dual SIM TD-LTE IN 128GB EB2101 (BBK Ebba),2021-06-21,qualcomm-snapdragon-750g-5g-sm7225-2-ab,6.0,4500,170.0,6.43,2021
+oneplus-6t,OnePlus 6T,2018-11-06,snapdragon-845,6.0,3700,185.0,6.41,2018
+6t-standard-edition-dual-sim-global-td-lte-a6013-128gb,6T Standard Edition Dual SIM Global TD-LTE A6013 128GB,2018-11-06,qualcomm-snapdragon-845-sdm845,6.0,3700,185.0,6.41,2018
+5t-star-wars-edition,OnePlus 5T Star Wars Edition,2017-01-01,snapdragon-835,6.0,3300,162.0,6.01,2017
+oneplus-5t,OnePlus 5T,2017-11-21,snapdragon-835,6.0,3300,162.0,6.01,2017
+3t-128gb,OnePlus 3T (128GB),2016-01-01,snapdragon-821,6.0,3400,158.0,,2016
+5-6gb-ram-64gb,OnePlus 5 (6GB RAM+64GB),2017-01-01,snapdragon-835,6.0,3300,153.0,,2017
+oneplus-5,OnePlus 5,2017-06-20,snapdragon-835,6.0,3300,153.0,5.5,2017
+oneplus-3,OnePlus 3,2016-06-14,snapdragon-820,6.0,3000,158.0,5.5,2016
+oneplus-3-dual-sim-td-lte-cn-a3000-64gb-bbk-rain,OnePlus 3 Dual SIM TD-LTE CN A3000 64GB (BBK Rain),2016-06-16,qualcomm-snapdragon-820-msm8996,6.0,3000,158.0,5.5,2016
+3,OnePlus 3,2016-06-01,qualcomm-msm8996-snapdragon-820,6.0,3000,158.0,,2016
+oneplus-3t,OnePlus 3T,2016-11-15,snapdragon-821,6.0,3400,158.0,5.5,2016
+oneplus-3-dual-sim-lte-a-na-a3000-64gb-bbk-rain,OnePlus 3 Dual SIM LTE-A NA A3000 64GB (BBK Rain),2016-06-16,qualcomm-snapdragon-820-msm8996,6.0,3000,158.0,5.5,2016
+oneplus-3-dual-sim-global-td-lte-a3003-64gb-bbk-rain,OnePlus 3 Dual SIM Global TD-LTE A3003 64GB (BBK Rain),2016-06-16,qualcomm-snapdragon-820-msm8996,6.0,3000,158.0,5.5,2016
+7-standard-edition-dual-sim-td-lte-cn-in-128gb-gm1901,7 Standard Edition Dual SIM TD-LTE CN IN 128GB GM1901,2019-06-04,snapdragon-855,6.0,3700,182.0,6.41,2019
+7-pro-premium-edition-dual-sim-td-lte-in-256gb-gm1911,7 Pro Premium Edition Dual SIM TD-LTE IN 256GB GM1911,2019-05-16,snapdragon-855,6.0,4000,206.0,6.67,2019
+6-dual-sim-global-td-lte-a6003-64gb,6 Dual SIM Global TD-LTE A6003 64GB,2018-05-22,qualcomm-snapdragon-845-sdm845,6.0,3300,177.0,6.28,2018
+6t-standard-edition-dual-sim-td-lte-cn-in-a6010-128gb,6T Standard Edition Dual SIM TD-LTE CN IN A6010 128GB,2018-11-06,qualcomm-snapdragon-845-sdm845,6.0,3700,185.0,6.41,2018
+6-special-edition,OnePlus 6 Special Edition 128GB,2018-01-01,snapdragon-845,6.0,3300,177.0,,2018
+oneplus-6,OnePlus 6,2018-05-22,snapdragon-845,6.0,3300,177.0,6.28,2018
+oneplus-6-special-edition,OnePlus 6 Special Edition,2018-01-01,snapdragon-845,6.0,3300,177.0,6.28,2018
+nord-n200-5g,Oneplus Nord N200 5G,2021-06-25,0,4.0,5000,189.0,6.49,2021
+nord-n100-global-dual-sim-td-lte-64gb-be2013,Nord N100 Global Dual SIM TD-LTE 64GB BE2013,2020-10-26,snapdragon-460,4.0,5000,188.0,6.52,2020
+nord-n200,OnePlus Nord N200 64GB,2021-01-01,snapdragon-480,4.0,5000,189.0,,2021
+nord-n300,OnePlus Nord N300,2022-10-24,dimensity-810,4.0,5000,190.0,6.56,2022
+nord-n20-se,OnePlus Nord N20 SE,2022-08-08,helio-g35,4.0,5000,187.0,,2022
+oneplus-nord-n100-global-dual-sim-td-lte-64gb-be2013-bbk-clover,OnePlus Nord N100 Global Dual SIM TD-LTE 64GB BE2013 (BBK Clover),2020-10-26,qualcomm-snapdragon-460-sm4250-aa,4.0,5000,188.0,6.52,2020
+nord-n100,OnePlus Nord N100,2020-01-01,snapdragon-460,4.0,5000,185.0,6.52,2020
+nord-n200-5g-td-lte-us-64gb-de2118,OnePlus Nord N200 5G TD-LTE US 64GB DE2118,2021-06-18,snapdragon-480,4.0,5000,197.0,6.49,2021
+nord-n100-td-lte-us-64gb-be2015,Nord N100 TD-LTE US 64GB BE2015,2021-01-14,snapdragon-460,4.0,5000,188.0,6.52,2021
+oneplus-nord-n100-td-lte-us-64gb-be2015-bbk-clover,OnePlus Nord N100 TD-LTE US 64GB BE2015 (BBK Clover),2021-01-14,qualcomm-snapdragon-460-sm4250-aa,4.0,5000,188.0,6.52,2021
+oneplus-nord-n100-5g,OnePlus Nord N100 5G,2020-01-01,snapdragon-460,4.0,5000,185.0,6.52,2020
+nord-n300-5g-td-lte-us-64gb-cph2389,Nord N300 5G TD-LTE US 64GB CPH2389,2022-11-04,mediatek-dimensity-810-mt6833p,4.0,5000,190.0,6.56,2022
+oneplus-nord-n100-td-lte-na-64gb-be2011-bbk-clover,OnePlus Nord N100 TD-LTE NA 64GB BE2011 (BBK Clover),2021-01-14,qualcomm-snapdragon-460-sm4250-aa,4.0,5000,188.0,6.52,2021
+nord-n200-5g-td-lte-na-64gb-de2117,OnePlus Nord N200 5G TD-LTE NA 64GB DE2117,2021-06-01,snapdragon-480,4.0,5000,189.0,6.49,2021
+oneplus-nord-n300-5g-td-lte-us-64gb-cph2389-bbk-2339,OnePlus Nord N300 5G TD-LTE US 64GB CPH2389 (BBK 2339),2022-11-04,mediatek-dimensity-810-mt6833p,4.0,5000,190.0,6.56,2022
+2,OnePlus 2,2015-07-01,snapdragon-810,4.0,3300,175.0,5.5,2015
+nord-n30-se,Oneplus Nord N30 SE,2024-01-31,0,4.0,5000,193.0,6.72,2024
+oneplus-2-global-dual-sim-td-lte-a2003-64gb,OnePlus 2 Global Dual SIM TD-LTE A2003 64GB,2015-08-11,qualcomm-snapdragon-810-msm8994-v2-1,4.0,3300,151.0,5.5,2015
+oneplus-2,OnePlus 2,2015-08-11,snapdragon-810,4.0,3300,175.0,5.5,2015
+oneplus-2-dual-sim-lte-a-na-a2005-64gb,OnePlus 2 Dual SIM LTE-A NA A2005 64GB,2015-09-01,qualcomm-snapdragon-810-msm8994-v2-1,4.0,3300,151.0,5.5,2015
+nord-n100-td-lte-na-64gb-be2011,Nord N100 TD-LTE NA 64GB BE2011,2021-01-14,snapdragon-460,4.0,5000,188.0,6.52,2021
+one,OnePlus One,2014-04-01,snapdragon-801,3.0,3100,162.0,5.5,2014
+oneplus-one-td-16gb-bbk-bacon,OnePlus One TD 16GB (BBK Bacon),2014-04-23,qualcomm-snapdragon-801-msm8974ac-v3,3.0,3100,160.0,5.5,2014
+oneplus-one-a0001-16gb-bbk-bacon,OnePlus One A0001 16GB (BBK Bacon),2014-04-23,qualcomm-snapdragon-801-msm8974ac-v3,3.0,3100,160.0,5.5,2014
+oneplus-one-td-64gb-bbk-bacon,OnePlus One TD 64GB (BBK Bacon),2014-04-23,qualcomm-snapdragon-801-msm8974ac-v3,3.0,3100,160.0,5.5,2014
+oneplus-2-global-dual-sim-td-lte-a2001-16gb,OnePlus 2 Global Dual SIM TD-LTE A2001 16GB,2015-08-01,qualcomm-snapdragon-810-msm8994-v2-1,3.0,3300,151.0,5.5,2015
+oneplus-x-dual-sim-lte-na-bbk-onyx,OnePlus X Dual SIM LTE NA (BBK Onyx),2015-11-06,qualcomm-snapdragon-801-msm8974ab-v3,3.0,2525,138.0,4.99,2015
+oneplus-x-dual-sim-td-lte-e1001-16gb-bbk-onyx,OnePlus X Dual SIM TD-LTE E1001 16GB (BBK Onyx),2015-11-06,qualcomm-snapdragon-801-msm8974ab-v3,3.0,2525,138.0,4.99,2015
+oneplus-x-dual-sim-lte-na-ceramic-edition-bbk-onyx,OnePlus X Dual SIM LTE NA Ceramic Edition (BBK Onyx),2015-12-11,qualcomm-snapdragon-801-msm8974ab-v3,3.0,2525,150.0,4.99,2015
+x,OnePlus X,2015-10-01,qualcomm-snapdragon-801,3.0,2525,138.0,5.0,2015
+oneplus-one,OnePlus One,2014-04-23,snapdragon-801,3.0,3100,162.0,5.5,2014
+oneplus-one-a0001-64gb-bbk-bacon,OnePlus One A0001 64GB (BBK Bacon),2014-04-23,qualcomm-snapdragon-801-msm8974ac-v3,3.0,3100,160.0,5.5,2014
+oneplus-x-dual-sim-td-lte-in-eu-16gb-bbk-onyx,OnePlus X Dual SIM TD-LTE IN EU 16GB (BBK Onyx),2015-11-06,qualcomm-snapdragon-801-msm8974ab-v3,3.0,2525,138.0,4.99,2015

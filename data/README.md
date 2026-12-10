@@ -1,0 +1,4 @@
+# Data provenance
+The supplied CSVs were derived from [GetTechAPI/TechAPI](https://github.com/GetTechAPI/TechAPI), using the original `build_dataset.py` script. The original source revision was not provided. Consult the upstream license and attribution requirements before redistribution; confirm permission to share internship materials. No claim of independent benchmark measurement is made. The CSVs are included in this local review package to reproduce the analysis. Do not publish them until redistribution rights are confirmed.
+
+`soc_all.csv`: 2,117 processor records; 184 observed AnTuTu scores. `oneplus_phones.csv`: 593 phone catalogue records. Only the labelled SoC subset is used for supervised regression. Missing predictor values are imputed within training folds. Phone records are joined to SoC scores for exploratory analysis only.

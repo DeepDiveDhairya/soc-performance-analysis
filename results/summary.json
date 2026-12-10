@@ -1,0 +1,22 @@
+{
+  "selected_model": "Random Forest (tuned)",
+  "best_tuning_params": {
+    "regressor__max_depth": 10,
+    "regressor__min_samples_split": 2,
+    "regressor__n_estimators": 100
+  },
+  "train_rows": 147,
+  "test_rows": 37,
+  "labelled_rows": 184,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "selected_metrics": {
+    "cv_r2_mean": 0.8484044273898531,
+    "cv_r2_std": 0.03292088672055498,
+    "cv_mae": 146016.3900295935,
+    "cv_rmse": 238334.28894846048,
+    "test_r2": 0.8810563799277246,
+    "test_mae": 193711.50946969754,
+    "test_rmse": 330599.8441683202
+  }
+}

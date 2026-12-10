@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Upstream dataset
+TechAPI/

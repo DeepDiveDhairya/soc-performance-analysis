@@ -6,6 +6,40 @@ A self-directed machine learning portfolio project, developed with AI-assisted d
 
 A Python regression and interactive analytics project exploring the relationship between mobile processor specifications and AnTuTu scores. The Streamlit dashboard includes hardware analytics, OnePlus catalogue insights, model evaluation and hypothetical predictions.
 
+## Dashboard preview
+
+[Browse all 16 dashboard screenshots](screenshots/README.md).
+
+### Performance Overview
+
+Benchmark totals, AnTuTu scores by release year, and manufacturer averages.
+
+[![Release-year trends](screenshots/overview.png)](screenshots/overview.png)
+
+### Hardware Analytics
+
+Filter by manufacturer, release year and process node.
+
+[![Hardware filters and benchmarks](screenshots/hardware_analytics.png)](screenshots/hardware_analytics.png)
+
+### OnePlus Insights
+
+Catalogue coverage, median RAM and median battery capacity.
+
+[![OnePlus dashboard](screenshots/oneplus_insights.png)](screenshots/oneplus_insights.png)
+
+### Model Lab
+
+Hold-out and cross-validation metrics, model comparison and permutation importance.
+
+[![Model evaluation and feature importance](screenshots/model_lab.png)](screenshots/model_lab.png)
+
+### ML Prediction
+
+Predicted score, empirical error range and comparison with existing chips.
+
+[![Estimated benchmark](screenshots/ml_prediction.png)](screenshots/ml_prediction.png)
+
 ## Quick start
 
 ```bash

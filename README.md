@@ -2,7 +2,7 @@
 
 **SoC Intelligence** · Machine learning & hardware analytics portfolio · Dhairya Joshi
 
-Extended from a Rubixe data science internship capstone for GTU, with subsequent AI-assisted code review and reproducibility improvements.
+A self-directed machine learning portfolio project, developed using third-party open data and AI-assisted development. It was not commissioned or supplied by Rubixe.
 
 A Python regression and interactive analytics project exploring the relationship between mobile processor specifications and AnTuTu scores. The Streamlit dashboard includes hardware analytics, OnePlus catalogue insights, model evaluation and hypothetical predictions.
 
@@ -94,6 +94,10 @@ The labelled sample is small; GPU fields are frequently missing. Random splits a
 - `figures/`: ten data-derived charts
 - `results/`: measured metrics, test predictions, correlations, importance and what-if predictions
 
-## Attribution and publication
+## Data source, attribution and licensing
 
-Data source: [GetTechAPI/TechAPI](https://github.com/GetTechAPI/TechAPI). See `data/README.md`. Confirm upstream licence, attribution, and internship publication permission before pushing to a public repository. No new source-code licence is assigned without the author's approval.
+**Data from [TechAPI](https://github.com/GetTechAPI/TechAPI)** ([source dataset](https://github.com/GetTechAPI/TechAPI/tree/develop/data)). The upstream hardware dataset is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The adapted CSV datasets are distributed under the same licence; see [data provenance and modifications](data/README.md). The historical source revision is not recorded.
+
+TechAPI software is separately licensed under MIT. Any reused upstream software retains its original copyright and licence notices; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The extent of code reuse has not been independently established. No new project-wide source-code licence is granted here.
+
+This personal portfolio project is not officially affiliated with OnePlus, TechAPI or Rubixe.

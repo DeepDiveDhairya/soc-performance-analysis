@@ -1,8 +1,8 @@
 # Data provenance and licence
 
-**Data from [TechAPI](https://github.com/GetTechAPI/TechAPI)**, sourced from its [develop/data directory](https://github.com/GetTechAPI/TechAPI/tree/develop/data). The exact historical source revision is not recorded.
+Selected third-party material: **Data from [TechAPI](https://github.com/GetTechAPI/TechAPI)**, sourced from its [develop/data directory](https://github.com/GetTechAPI/TechAPI/tree/develop/data). The exact historical source revision is not recorded.
 
-The upstream [data licence](https://github.com/GetTechAPI/TechAPI/blob/develop/data/LICENSE.md) specifies [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). The adapted CSV datasets in this directory are distributed under the same licence, subject to the rights in the source material.
+The upstream [data licence](https://github.com/GetTechAPI/TechAPI/blob/develop/data/LICENSE.md) specifies [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). TechAPI-derived portions and adaptations are distributed under CC BY-SA 4.0, including applicable share-alike requirements for adapted datasets. The project uses selected upstream material rather than the entire TechAPI dataset. Exact record-level source boundaries and rights in any other material have not been independently verified.
 
 ## Adaptations
 
